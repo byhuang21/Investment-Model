@@ -2,7 +2,7 @@ slug: post_quantum_cybersecurity
 name: 零信任与后量子网络安全
 status: DORMANT
 created_at: '2026-11-25'
-last_scanned_at: '2026-11-25'
+last_scanned_at: '2026-11-29'
 last_state_change_at: '2026-11-25'
 thesis_snapshot:
   profit_pool_description: 企业云原生安全与政府关键基础设施防护的刚性订阅预算池
@@ -54,13 +54,13 @@ history:
   evidence: 'Enrolled blind-discovery signal (CROSS_SECTOR_PROBE: 36 条 SEC 180天公告)'
 latest_radar_snapshot:
   slug: post_quantum_cybersecurity
-  as_of_date: '2026-11-25'
+  as_of_date: '2026-11-29'
   leaders_aggregate_revenue_usd_m: 380.44
   leaders_median_yoy_growth: 3.7653
   leaders_sampled: 1
   usaspending_12m_award_usd_m: 0.33
   usaspending_yoy_growth: null
-  sec_cluster_filings_180d: 36
+  sec_cluster_filings_180d: 34
   sec_discovered_tickers:
   - SVAQ
   - CHAR
@@ -70,7 +70,6 @@ latest_radar_snapshot:
   - LSCC
   - QNME
   - AXIN
-  - QNT
   - QUCY
   - WYY
   - XGPU

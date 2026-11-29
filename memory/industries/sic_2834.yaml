@@ -1,0 +1,57 @@
+slug: sic_2834
+name: Pharmaceutical Preparations (SIC 2834)
+status: DORMANT
+created_at: '2026-11-29'
+last_scanned_at: '2026-11-29'
+last_state_change_at: '2026-11-29'
+thesis_snapshot:
+  profit_pool_description: 一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群
+  demand_innovation_hypothesis: 180 天内出现 17 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+  winner_take_all_dynamics: Pending Layer 1/3 human thesis refinement.
+signals:
+  sec_keywords: []
+  sic_codes:
+  - '2834'
+  naics_codes: []
+  usaspending_keywords: []
+  bellwether_mentions: []
+awaken_conditions:
+  min_leaders_aggregate_revenue_usd_m: 1000
+  consecutive_high_growth_quarters: 2
+  min_sector_yoy_revenue_growth: 0.25
+  usaspending_12m_award_usd_m: 250
+  min_sec_cluster_filings_180d: 3
+leader_tickers:
+- RNA
+- BIVI
+- RGBP
+- APVO
+- BRBM
+candidate_tickers:
+- RNA
+- BIVI
+- RGBP
+- APVO
+- BRBM
+- SBFM
+- RZRA
+- GOVX
+- NUOX
+- IMNN
+history:
+- date: '2026-11-29'
+  event: AUTO_ENROLLED_DORMANT
+  from_status: null
+  to_status: DORMANT
+  evidence: 'Enrolled blind-discovery signal (SEC_S1_CLUSTER: 17 家公司 180天递交 S-1)'
+latest_radar_snapshot:
+  slug: sic_2834
+  as_of_date: '2026-11-29'
+  leaders_aggregate_revenue_usd_m: 3.35
+  leaders_median_yoy_growth: -0.3734
+  leaders_sampled: 2
+  usaspending_12m_award_usd_m: 0.0
+  usaspending_yoy_growth: null
+  sec_cluster_filings_180d: 0
+  sec_discovered_tickers: []
+  transcript_mentions: 0

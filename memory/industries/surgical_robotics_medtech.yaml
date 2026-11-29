@@ -2,7 +2,7 @@ slug: surgical_robotics_medtech
 name: 手术机器人与微创精准医疗
 status: ACTIVE
 created_at: '2026-11-25'
-last_scanned_at: '2026-11-25'
+last_scanned_at: '2026-11-29'
 last_state_change_at: '2026-11-25'
 thesis_snapshot:
   profit_pool_description: 高值微创手术器械与高频一次性耗材的刚性医疗利润池
@@ -56,7 +56,7 @@ history:
     sec_cluster_180d (43 >= 3)'
 latest_radar_snapshot:
   slug: surgical_robotics_medtech
-  as_of_date: '2026-11-25'
+  as_of_date: '2026-11-29'
   leaders_aggregate_revenue_usd_m: 39925.9
   leaders_median_yoy_growth: 0.073
   leaders_sampled: 4
