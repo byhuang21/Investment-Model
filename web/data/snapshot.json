@@ -1,6 +1,6 @@
 {
   "env": "prod",
-  "generated_at": "2026-12-05T03:29:13.453523+00:00",
+  "generated_at": "2026-12-05T21:36:04.563106+00:00",
   "rules_version": "0.3.0",
   "rules": {
     "version": "0.3.0",
@@ -1855,9 +1855,9 @@
         "company_name": "CAVA Group, Inc.",
         "cik": "0001639438",
         "industry_slug": "initial_calibration_cohort",
-        "status": "PENDING_HUMAN_REVIEW",
+        "status": "REJECTED",
         "created_at": "2026-11-23",
-        "updated_at": "2026-11-25",
+        "updated_at": "2026-12-05",
         "layer2_track_qualified": "operating_leverage_compounder",
         "odds_check": {
           "current_market_cap_usd_m": 5706.63,
@@ -1984,9 +1984,9 @@
               }
             },
             "human_subjective_score": null,
-            "human_notes": "",
-            "reviewed_by_human": false,
-            "reviewed_at": null
+            "human_notes": "三层人类审阅淘汰：用户明确无投资兴趣，归档至淘汰库供半年期复盘对照。",
+            "reviewed_by_human": true,
+            "reviewed_at": "2026-12-05"
           }
         },
         "decision": {
@@ -2007,9 +2007,9 @@
         "company_name": "Celsius Holdings, Inc.",
         "cik": "0001341766",
         "industry_slug": "initial_calibration_cohort",
-        "status": "PENDING_HUMAN_REVIEW",
+        "status": "REJECTED",
         "created_at": "2026-11-23",
-        "updated_at": "2026-11-25",
+        "updated_at": "2026-12-05",
         "layer2_track_qualified": "profitable_compounder",
         "odds_check": {
           "current_market_cap_usd_m": 7130.83,
@@ -2136,9 +2136,9 @@
               }
             },
             "human_subjective_score": null,
-            "human_notes": "",
-            "reviewed_by_human": false,
-            "reviewed_at": null
+            "human_notes": "三层人类审阅淘汰：用户明确无投资兴趣，归档至淘汰库供半年期复盘对照。",
+            "reviewed_by_human": true,
+            "reviewed_at": "2026-12-05"
           }
         },
         "decision": {
@@ -2159,9 +2159,9 @@
         "company_name": "Duolingo, Inc.",
         "cik": "0001562088",
         "industry_slug": "initial_calibration_cohort",
-        "status": "PENDING_HUMAN_REVIEW",
+        "status": "REJECTED",
         "created_at": "2026-11-23",
-        "updated_at": "2026-11-25",
+        "updated_at": "2026-12-05",
         "layer2_track_qualified": "profitable_compounder",
         "odds_check": {
           "current_market_cap_usd_m": 6841.79,
@@ -2288,9 +2288,9 @@
               }
             },
             "human_subjective_score": null,
-            "human_notes": "",
-            "reviewed_by_human": false,
-            "reviewed_at": null
+            "human_notes": "三层人类审阅淘汰：用户明确无投资兴趣，归档至淘汰库供半年期复盘对照。",
+            "reviewed_by_human": true,
+            "reviewed_at": "2026-12-05"
           }
         },
         "decision": {
@@ -2311,9 +2311,9 @@
         "company_name": "e.l.f. Beauty, Inc.",
         "cik": "0001600033",
         "industry_slug": "initial_calibration_cohort",
-        "status": "PENDING_HUMAN_REVIEW",
+        "status": "REJECTED",
         "created_at": "2026-11-23",
-        "updated_at": "2026-11-25",
+        "updated_at": "2026-12-05",
         "layer2_track_qualified": "profitable_compounder",
         "odds_check": {
           "current_market_cap_usd_m": 6120.01,
@@ -2440,9 +2440,9 @@
               }
             },
             "human_subjective_score": null,
-            "human_notes": "",
-            "reviewed_by_human": false,
-            "reviewed_at": null
+            "human_notes": "三层人类审阅淘汰：用户明确无投资兴趣，归档至淘汰库供半年期复盘对照。",
+            "reviewed_by_human": true,
+            "reviewed_at": "2026-12-05"
           }
         },
         "decision": {
@@ -2463,9 +2463,9 @@
         "company_name": "IES Holdings, Inc.",
         "cik": "0001048268",
         "industry_slug": "initial_calibration_cohort",
-        "status": "PENDING_HUMAN_REVIEW",
+        "status": "REJECTED",
         "created_at": "2026-11-23",
-        "updated_at": "2026-11-25",
+        "updated_at": "2026-12-05",
         "layer2_track_qualified": "operating_leverage_compounder",
         "odds_check": {
           "current_market_cap_usd_m": 6617.69,
@@ -2592,9 +2592,9 @@
               }
             },
             "human_subjective_score": null,
-            "human_notes": "",
-            "reviewed_by_human": false,
-            "reviewed_at": null
+            "human_notes": "三层人类审阅淘汰：用户明确无投资兴趣，归档至淘汰库供半年期复盘对照。",
+            "reviewed_by_human": true,
+            "reviewed_at": "2026-12-05"
           }
         },
         "decision": {
@@ -2615,9 +2615,9 @@
         "company_name": "Powell Industries, Inc.",
         "cik": "0000080420",
         "industry_slug": "initial_calibration_cohort",
-        "status": "PENDING_HUMAN_REVIEW",
+        "status": "REJECTED",
         "created_at": "2026-11-23",
-        "updated_at": "2026-11-25",
+        "updated_at": "2026-12-05",
         "layer2_track_qualified": "profitable_compounder",
         "odds_check": {
           "current_market_cap_usd_m": 5402.42,
@@ -2744,9 +2744,9 @@
               }
             },
             "human_subjective_score": null,
-            "human_notes": "",
-            "reviewed_by_human": false,
-            "reviewed_at": null
+            "human_notes": "三层人类审阅淘汰：用户明确无投资兴趣，归档至淘汰库供半年期复盘对照。",
+            "reviewed_by_human": true,
+            "reviewed_at": "2026-12-05"
           }
         },
         "decision": {
@@ -4704,6 +4704,156 @@
         "filing_accession": "0001035267-26-000071"
       },
       "notes": "Too large for 10x Coffee Can odds universe."
+    },
+    {
+      "ticker": "CAVA",
+      "rejected_at": "2026-12-05",
+      "stage": "LAYER3_HUMAN",
+      "industry_slug": "initial_calibration_cohort",
+      "failed_rules": [
+        "human_layer3_no_interest"
+      ],
+      "price_at_rejection_usd": 59.89,
+      "market_cap_at_rejection_usd_m": 6997.76,
+      "spy_price_at_rejection": 728.08,
+      "qqq_price_at_rejection": 654.41,
+      "metrics_snapshot": {
+        "company_name": "CAVA Group, Inc.",
+        "market_cap_usd_m": 6997.76,
+        "ttm_revenue_usd_m": 1438.13,
+        "revenue_yoy_growth": 0.2703,
+        "gross_margin": 0.2437,
+        "ocf_usd_m": 221.9,
+        "fcf_usd_m": 39.95,
+        "annual_share_dilution": 0.0074,
+        "filing_accession": "0001628280-26-070344"
+      },
+      "notes": "Layer 3 human rejection: user explicitly indicated no investment interest."
+    },
+    {
+      "ticker": "CELH",
+      "rejected_at": "2026-12-05",
+      "stage": "LAYER3_HUMAN",
+      "industry_slug": "initial_calibration_cohort",
+      "failed_rules": [
+        "human_layer3_no_interest"
+      ],
+      "price_at_rejection_usd": 33.84,
+      "market_cap_at_rejection_usd_m": 8478.83,
+      "spy_price_at_rejection": 728.08,
+      "qqq_price_at_rejection": 654.41,
+      "metrics_snapshot": {
+        "company_name": "Celsius Holdings, Inc.",
+        "market_cap_usd_m": 8478.83,
+        "ttm_revenue_usd_m": 3169.4,
+        "revenue_yoy_growth": 0.4909,
+        "gross_margin": 0.4764,
+        "ocf_usd_m": 330.75,
+        "fcf_usd_m": 269.01,
+        "annual_share_dilution": -0.0197,
+        "filing_accession": "0001341766-26-000062"
+      },
+      "notes": "Layer 3 human rejection: user explicitly indicated no investment interest."
+    },
+    {
+      "ticker": "DUOL",
+      "rejected_at": "2026-12-05",
+      "stage": "LAYER3_HUMAN",
+      "industry_slug": "initial_calibration_cohort",
+      "failed_rules": [
+        "human_layer3_no_interest"
+      ],
+      "price_at_rejection_usd": 161.3,
+      "market_cap_at_rejection_usd_m": 7609.85,
+      "spy_price_at_rejection": 728.08,
+      "qqq_price_at_rejection": 654.41,
+      "metrics_snapshot": {
+        "company_name": "Duolingo, Inc.",
+        "market_cap_usd_m": 7609.85,
+        "ttm_revenue_usd_m": 1182.3,
+        "revenue_yoy_growth": 0.2261,
+        "gross_margin": 0.7281,
+        "ocf_usd_m": 435.75,
+        "fcf_usd_m": 407.02,
+        "annual_share_dilution": 0.0526,
+        "filing_accession": "0001628280-26-069692"
+      },
+      "notes": "Layer 3 human rejection: user explicitly indicated no investment interest."
+    },
+    {
+      "ticker": "ELF",
+      "rejected_at": "2026-12-05",
+      "stage": "LAYER3_HUMAN",
+      "industry_slug": "initial_calibration_cohort",
+      "failed_rules": [
+        "human_layer3_no_interest"
+      ],
+      "price_at_rejection_usd": 123.65,
+      "market_cap_at_rejection_usd_m": 7313.61,
+      "spy_price_at_rejection": 728.08,
+      "qqq_price_at_rejection": 654.41,
+      "metrics_snapshot": {
+        "company_name": "e.l.f. Beauty, Inc.",
+        "market_cap_usd_m": 7313.61,
+        "ttm_revenue_usd_m": 1938.99,
+        "revenue_yoy_growth": 0.3993,
+        "gross_margin": 0.7442,
+        "ocf_usd_m": 288.17,
+        "fcf_usd_m": 275.69,
+        "annual_share_dilution": 0.0115,
+        "filing_accession": "0001600033-26-000050"
+      },
+      "notes": "Layer 3 human rejection: user explicitly indicated no investment interest."
+    },
+    {
+      "ticker": "IESC",
+      "rejected_at": "2026-12-05",
+      "stage": "LAYER3_HUMAN",
+      "industry_slug": "initial_calibration_cohort",
+      "failed_rules": [
+        "human_layer3_no_interest"
+      ],
+      "price_at_rejection_usd": 193.52,
+      "market_cap_at_rejection_usd_m": 7723.76,
+      "spy_price_at_rejection": 728.08,
+      "qqq_price_at_rejection": 654.41,
+      "metrics_snapshot": {
+        "company_name": "IES Holdings, Inc.",
+        "market_cap_usd_m": 7723.76,
+        "ttm_revenue_usd_m": 4477.91,
+        "revenue_yoy_growth": 0.3282,
+        "gross_margin": 0.2656,
+        "ocf_usd_m": 364.52,
+        "fcf_usd_m": 201.44,
+        "annual_share_dilution": -0.0001,
+        "filing_accession": "0001048268-26-000175"
+      },
+      "notes": "Layer 3 human rejection: user explicitly indicated no investment interest."
+    },
+    {
+      "ticker": "POWL",
+      "rejected_at": "2026-12-05",
+      "stage": "LAYER3_HUMAN",
+      "industry_slug": "initial_calibration_cohort",
+      "failed_rules": [
+        "human_layer3_no_interest"
+      ],
+      "price_at_rejection_usd": 168.85,
+      "market_cap_at_rejection_usd_m": 6156.01,
+      "spy_price_at_rejection": 728.08,
+      "qqq_price_at_rejection": 654.41,
+      "metrics_snapshot": {
+        "company_name": "Powell Industries, Inc.",
+        "market_cap_usd_m": 6156.01,
+        "ttm_revenue_usd_m": 1256.25,
+        "revenue_yoy_growth": 0.1376,
+        "gross_margin": 0.3128,
+        "ocf_usd_m": 433.69,
+        "fcf_usd_m": 415.23,
+        "annual_share_dilution": 0.0061,
+        "filing_accession": "0000080420-26-000143"
+      },
+      "notes": "Layer 3 human rejection: user explicitly indicated no investment interest."
     }
   ],
   "post_mortem": {

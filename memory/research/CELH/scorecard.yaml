@@ -2,9 +2,9 @@ ticker: CELH
 company_name: Celsius Holdings, Inc.
 cik: '0001341766'
 industry_slug: initial_calibration_cohort
-status: PENDING_HUMAN_REVIEW
+status: REJECTED
 created_at: '2026-11-23'
-updated_at: '2026-11-25'
+updated_at: '2026-12-05'
 layer2_track_qualified: profitable_compounder
 odds_check:
   current_market_cap_usd_m: 7130.83
@@ -117,9 +117,9 @@ dimensions:
         plan_10b5_1_sell_usd: 0
         net_open_market_usd: 2398627.8
     human_subjective_score: null
-    human_notes: ''
-    reviewed_by_human: false
-    reviewed_at: null
+    human_notes: 三层人类审阅淘汰：用户明确无投资兴趣，归档至淘汰库供半年期复盘对照。
+    reviewed_by_human: true
+    reviewed_at: '2026-12-05'
 decision:
   three_sentence_memo:
   - ''

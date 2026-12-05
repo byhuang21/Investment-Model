@@ -114,7 +114,7 @@ def _resolve_target_tickers(
         sc = read_yaml(sc_path)
         if all_drafting and sc.get("status") != "DRAFTING_EVIDENCE":
             continue
-        if sc.get("status") == "APPROVED_FOR_CAN":
+        if sc.get("status") in {"APPROVED_FOR_CAN", "REJECTED", "MOVED_TO_NEAR_MISS"}:
             continue
         found.append(str(sc.get("ticker", entry.name)).upper())
     return found

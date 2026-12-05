@@ -187,7 +187,8 @@ def route_pass(
         existing = read_yaml(scorecard_path)
         existing_status = str(existing.get("status", "")).upper()
         if (
-            existing_status in {"PENDING_HUMAN_REVIEW", "APPROVED_FOR_CAN"}
+            existing_status
+            in {"PENDING_HUMAN_REVIEW", "APPROVED_FOR_CAN", "REJECTED", "MOVED_TO_NEAR_MISS"}
             or existing.get("dimensions", {}).get("5_management", {}).get("reviewed_by_human")
         ):
             return scorecard_path

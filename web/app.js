@@ -115,8 +115,10 @@ function syncHeaderAndBadges() {
   const activeInd = (s.industries || []).filter((i) => i.status === "ACTIVE").length;
   const screenerTotal =
     (s.research || []).length + (s.near_miss || []).length + (s.rejected_log || []).length;
-  const pendingResearch = (s.research || []).filter(
-    (r) => r.scorecard?.status !== "APPROVED_FOR_CAN"
+  const pendingResearch = (s.research || []).filter((r) =>
+    ["DRAFTING_EVIDENCE", "PENDING_HUMAN_REVIEW"].includes(
+      String(r.scorecard?.status || "PENDING_HUMAN_REVIEW").toUpperCase()
+    )
   ).length;
 
   document.getElementById("badge-active-industries").textContent = String(activeInd);
@@ -240,8 +242,10 @@ function renderOverview() {
   const s = appState.snapshot;
   const activeInd = (s.industries || []).filter((i) => i.status === "ACTIVE").length;
   const dormantInd = (s.industries || []).filter((i) => i.status === "DORMANT").length;
-  const pendingResearch = (s.research || []).filter(
-    (r) => r.scorecard?.status !== "APPROVED_FOR_CAN"
+  const pendingResearch = (s.research || []).filter((r) =>
+    ["DRAFTING_EVIDENCE", "PENDING_HUMAN_REVIEW"].includes(
+      String(r.scorecard?.status || "PENDING_HUMAN_REVIEW").toUpperCase()
+    )
   );
   const inCan = s.coffee_can || [];
   const nearMiss = s.near_miss || [];
@@ -816,12 +820,13 @@ function renderDeepDive() {
     Boolean(String(draft.forwardValuationNote || "").trim()) && draft.longTermRunwayIntact;
   const valuationPassed = require10yVeto ? oddsPassed : forwardGatePassed || oddsPassed;
   const alreadyInCan = sc.status === "APPROVED_FOR_CAN";
+  const isRejected = sc.status === "REJECTED";
   const isLive = appState.mode === "live-rw";
 
   const ribbon = list
     .map((item) => {
       const st = item.scorecard?.status;
-      const dot = st === "APPROVED_FOR_CAN" ? "✓ " : "";
+      const dot = st === "APPROVED_FOR_CAN" ? "✓ " : st === "REJECTED" ? "× " : "";
       return `<button type="button" class="pill-btn ${item.ticker === current.ticker ? "is-active" : ""}" data-select-research="${esc(item.ticker)}">${dot}${esc(item.ticker)}</button>`;
     })
     .join("");
@@ -857,7 +862,7 @@ function renderDeepDive() {
               <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
                 <span class="mono strong" style="font-size:18px;">${esc(sc.ticker)}</span>
                 <span class="secondary">${esc(sc.company_name)}</span>
-                <span class="badge ${alreadyInCan ? "badge-success" : "badge-warning"} mono">${esc(sc.status)}</span>
+                <span class="badge ${alreadyInCan ? "badge-success" : isRejected ? "badge-muted" : "badge-warning"} mono">${esc(sc.status)}</span>
               </div>
               <p class="card-desc mono">CIK ${esc(sc.cik)} · 轨道：${esc(sc.layer2_track_qualified)} · Accession ${(f4.filing_refs || ["—"])[0]}</p>
             </div>
