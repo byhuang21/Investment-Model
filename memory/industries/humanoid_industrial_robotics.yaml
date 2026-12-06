@@ -1,0 +1,79 @@
+slug: humanoid_industrial_robotics
+name: 人形与工业协作机器人
+status: ACTIVE
+created_at: '2026-12-06'
+last_scanned_at: '2026-12-06'
+last_state_change_at: '2026-12-06'
+thesis_snapshot:
+  profit_pool_description: 全球制造业与仓储物流人工替代的万亿级劳动力成本存量池
+  demand_innovation_hypothesis: 端到端具身智能模型突破泛化瓶颈，推动工业与物流机器人规模商业化
+  winner_take_all_dynamics: Pending Layer 1/3 human thesis refinement.
+signals:
+  sec_keywords:
+  - humanoid robot
+  - warehouse robotics
+  sic_codes: []
+  naics_codes: []
+  usaspending_keywords:
+  - autonomous robotics
+  bellwether_mentions: []
+awaken_conditions:
+  min_leaders_aggregate_revenue_usd_m: 1000
+  consecutive_high_growth_quarters: 2
+  min_sector_yoy_revenue_growth: 0.25
+  usaspending_12m_award_usd_m: 250
+  min_sec_cluster_filings_180d: 3
+leader_tickers:
+- AGLT
+- FFAI
+- VTIX
+- DIOD
+- FFR
+candidate_tickers:
+- AGLT
+- FFAI
+- VTIX
+- DIOD
+- FFR
+- CRNC
+- INOD
+- NTWO
+- NXNT
+- UUUU
+- KULR
+history:
+- date: '2026-12-06'
+  event: AUTO_ENROLLED_DORMANT
+  from_status: null
+  to_status: DORMANT
+  evidence: 'Enrolled blind-discovery signal (CROSS_SECTOR_PROBE: 39 条 SEC 180天公告)'
+- date: '2026-12-06'
+  event: AUTO_AWAKENED
+  from_status: DORMANT
+  to_status: ACTIVE
+  evidence: 'AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($1,782M >= $1,000M);
+    sector_yoy (166.7% >= 25%); sec_cluster_180d (39 >= 3)'
+latest_radar_snapshot:
+  slug: humanoid_industrial_robotics
+  as_of_date: '2026-12-06'
+  leaders_aggregate_revenue_usd_m: 1781.98
+  leaders_median_yoy_growth: 1.6667
+  leaders_sampled: 3
+  usaspending_12m_award_usd_m: 8.53
+  usaspending_yoy_growth: -0.0415
+  sec_cluster_filings_180d: 39
+  sec_discovered_tickers:
+  - AGLT
+  - FFAI
+  - VTIX
+  - DIOD
+  - FFR
+  - TSLA
+  - CRNC
+  - INOD
+  - NTWO
+  - NVDA
+  - NXNT
+  - UUUU
+  - KULR
+  transcript_mentions: 0

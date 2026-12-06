@@ -2,7 +2,7 @@ slug: industrial_smr_nuclear
 name: 微型模块化核电 (SMR) 与先进核能
 status: DORMANT
 created_at: '2026-11-24'
-last_scanned_at: '2026-11-29'
+last_scanned_at: '2026-12-06'
 last_state_change_at: '2026-10-01'
 thesis_snapshot:
   profit_pool_description: AI 数据中心与重工业 24/7 零碳基荷电力长期替代空间
@@ -51,6 +51,7 @@ candidate_tickers:
 - MRCO
 - NSAI
 - SEI
+- TACO
 history:
 - date: '2026-10-01'
   event: SEEDED
@@ -63,13 +64,13 @@ leader_tickers:
 - NNE
 latest_radar_snapshot:
   slug: industrial_smr_nuclear
-  as_of_date: '2026-11-29'
-  leaders_aggregate_revenue_usd_m: 2.73
+  as_of_date: '2026-12-06'
+  leaders_aggregate_revenue_usd_m: 3.93
   leaders_median_yoy_growth: -0.9573
-  leaders_sampled: 1
+  leaders_sampled: 2
   usaspending_12m_award_usd_m: 8.07
   usaspending_yoy_growth: null
-  sec_cluster_filings_180d: 45
+  sec_cluster_filings_180d: 44
   sec_discovered_tickers:
   - NUCL
   - GRDX
@@ -84,7 +85,6 @@ latest_radar_snapshot:
   - APTT
   - FISN
   - GFUZ
-  - GHM
   - LEU
   - LIS
   - MESH

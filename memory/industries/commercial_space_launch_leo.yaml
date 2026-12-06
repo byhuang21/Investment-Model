@@ -2,7 +2,7 @@ slug: commercial_space_launch_leo
 name: 商业航天发射与低轨卫星
 status: ACTIVE
 created_at: '2026-11-29'
-last_scanned_at: '2026-11-29'
+last_scanned_at: '2026-12-06'
 last_state_change_at: '2026-11-29'
 thesis_snapshot:
   profit_pool_description: 全球宽带通信、遥感与国防天基互联基础设施市场
@@ -54,17 +54,16 @@ history:
     ($1,881M >= $250M); sec_cluster_180d (24 >= 3)'
 latest_radar_snapshot:
   slug: commercial_space_launch_leo
-  as_of_date: '2026-11-29'
+  as_of_date: '2026-12-06'
   leaders_aggregate_revenue_usd_m: 515.32
   leaders_median_yoy_growth: 2.2991
   leaders_sampled: 4
-  usaspending_12m_award_usd_m: 1880.94
-  usaspending_yoy_growth: -0.3109
-  sec_cluster_filings_180d: 24
+  usaspending_12m_award_usd_m: 3660.63
+  usaspending_yoy_growth: 0.3413
+  sec_cluster_filings_180d: 22
   sec_discovered_tickers:
   - ASTS
   - FLY
-  - SPCX
   - MOBX
   - FJET
   - AMZN

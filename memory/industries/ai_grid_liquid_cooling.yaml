@@ -2,7 +2,7 @@ slug: ai_grid_liquid_cooling
 name: AI 数据中心液冷与高压配电
 status: ACTIVE
 created_at: '2026-11-24'
-last_scanned_at: '2026-11-29'
+last_scanned_at: '2026-12-06'
 last_state_change_at: '2026-10-01'
 thesis_snapshot:
   profit_pool_description: 北美老旧电网升级与 AI 高密度算力机房供配电/散热改造的千亿级存量基础设施池
@@ -56,6 +56,7 @@ candidate_tickers:
 - APLD
 - ECL
 - GLXY
+- NUAI
 history:
 - date: '2026-10-01'
   event: SEEDED
@@ -70,13 +71,13 @@ leader_tickers:
 - FIX
 latest_radar_snapshot:
   slug: ai_grid_liquid_cooling
-  as_of_date: '2026-11-29'
+  as_of_date: '2026-12-06'
   leaders_aggregate_revenue_usd_m: 35022.02
   leaders_median_yoy_growth: 0.3508
   leaders_sampled: 5
-  usaspending_12m_award_usd_m: 330.98
-  usaspending_yoy_growth: -0.0655
-  sec_cluster_filings_180d: 138
+  usaspending_12m_award_usd_m: 364.81
+  usaspending_yoy_growth: 0.0342
+  sec_cluster_filings_180d: 133
   sec_discovered_tickers:
   - NNBR
   - WOR
@@ -84,11 +85,11 @@ latest_radar_snapshot:
   - XLAB
   - AAON
   - APLD
-  - HIVE
   - SMCI
   - SPKLF
   - AIB
   - CC
+  - HIVE
   - IREN
   - ACCV
   - AIRJ
@@ -102,14 +103,17 @@ latest_radar_snapshot:
   - ALIS
   - APUR
   - BACC
-  - BGDE
+  - CNM
+  - CRWV
   - DGXX
   - EQIX
   - ESI
   - ETN
   - FLEX
   - FRMM
+  - HUT
   - MAIR
+  - MOD
   - NMAD
   - NVT
   - PACH
@@ -117,7 +121,6 @@ latest_radar_snapshot:
   - SNX
   - SOAR
   - SOLS
-  - UIS
   - VRT
   - VWAV
   - WCC

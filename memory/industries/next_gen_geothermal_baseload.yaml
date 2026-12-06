@@ -1,0 +1,71 @@
+slug: next_gen_geothermal_baseload
+name: 新一代增强地热基荷能源
+status: ACTIVE
+created_at: '2026-12-06'
+last_scanned_at: '2026-12-06'
+last_state_change_at: '2026-12-06'
+thesis_snapshot:
+  profit_pool_description: 24/7 零碳基荷电力与超大规模数据中心长期购电协议市场
+  demand_innovation_hypothesis: 水平钻井压裂技术跨界应用于深层地热，解锁可复制的全天候清洁基荷
+  winner_take_all_dynamics: Pending Layer 1/3 human thesis refinement.
+signals:
+  sec_keywords:
+  - enhanced geothermal
+  - geothermal power purchase
+  sic_codes: []
+  naics_codes: []
+  usaspending_keywords:
+  - geothermal energy
+  bellwether_mentions: []
+awaken_conditions:
+  min_leaders_aggregate_revenue_usd_m: 1000
+  consecutive_high_growth_quarters: 2
+  min_sector_yoy_revenue_growth: 0.25
+  usaspending_12m_award_usd_m: 250
+  min_sec_cluster_filings_180d: 3
+leader_tickers:
+- FRVO
+- ORA
+- BOOM
+- LBRT
+- BKR
+candidate_tickers:
+- FRVO
+- ORA
+- BOOM
+- LBRT
+- BKR
+- NBR
+- SLB
+- WHK
+history:
+- date: '2026-12-06'
+  event: AUTO_ENROLLED_DORMANT
+  from_status: null
+  to_status: DORMANT
+  evidence: 'Enrolled blind-discovery signal (CROSS_SECTOR_PROBE: 19 条 SEC 180天公告)'
+- date: '2026-12-06'
+  event: AUTO_AWAKENED
+  from_status: DORMANT
+  to_status: ACTIVE
+  evidence: 'AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($35,007M >= $1,000M);
+    sec_cluster_180d (19 >= 3)'
+latest_radar_snapshot:
+  slug: next_gen_geothermal_baseload
+  as_of_date: '2026-12-06'
+  leaders_aggregate_revenue_usd_m: 35007.4
+  leaders_median_yoy_growth: 0.0868
+  leaders_sampled: 4
+  usaspending_12m_award_usd_m: 1.43
+  usaspending_yoy_growth: null
+  sec_cluster_filings_180d: 19
+  sec_discovered_tickers:
+  - FRVO
+  - ORA
+  - BOOM
+  - LBRT
+  - BKR
+  - NBR
+  - SLB
+  - WHK
+  transcript_mentions: 0

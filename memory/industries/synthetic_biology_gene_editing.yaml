@@ -2,7 +2,7 @@ slug: synthetic_biology_gene_editing
 name: 基因编辑与合成生物制造
 status: DORMANT
 created_at: '2026-11-29'
-last_scanned_at: '2026-11-29'
+last_scanned_at: '2026-12-06'
 last_state_change_at: '2026-11-29'
 thesis_snapshot:
   profit_pool_description: 罕见病根治型疗法与高附加值生物基材料替代池
@@ -44,6 +44,7 @@ candidate_tickers:
 - OBX
 - SNTI
 - TWST
+- ARE
 history:
 - date: '2026-11-29'
   event: AUTO_ENROLLED_DORMANT
@@ -52,12 +53,12 @@ history:
   evidence: 'Enrolled blind-discovery signal (CROSS_SECTOR_PROBE: 45 条 SEC 180天公告)'
 latest_radar_snapshot:
   slug: synthetic_biology_gene_editing
-  as_of_date: '2026-11-29'
+  as_of_date: '2026-12-06'
   leaders_aggregate_revenue_usd_m: 66.11
   leaders_median_yoy_growth: -0.4718
   leaders_sampled: 4
-  usaspending_12m_award_usd_m: 7.47
-  usaspending_yoy_growth: 1.7622
+  usaspending_12m_award_usd_m: 8.36
+  usaspending_yoy_growth: 2.0917
   sec_cluster_filings_180d: 45
   sec_discovered_tickers:
   - NTLA
@@ -66,12 +67,13 @@ latest_radar_snapshot:
   - ALLO
   - ABSI
   - CNTM
-  - EXOZ
   - AZTA
   - AZTR
   - DNA
   - ENHA
+  - EXOZ
   - OBX
   - SNTI
+  - ARE
   - TWST
   transcript_mentions: 0

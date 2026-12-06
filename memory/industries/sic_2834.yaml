@@ -2,7 +2,7 @@ slug: sic_2834
 name: Pharmaceutical Preparations (SIC 2834)
 status: DORMANT
 created_at: '2026-11-29'
-last_scanned_at: '2026-11-29'
+last_scanned_at: '2026-12-06'
 last_state_change_at: '2026-11-29'
 thesis_snapshot:
   profit_pool_description: 一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群
@@ -46,7 +46,7 @@ history:
   evidence: 'Enrolled blind-discovery signal (SEC_S1_CLUSTER: 17 家公司 180天递交 S-1)'
 latest_radar_snapshot:
   slug: sic_2834
-  as_of_date: '2026-11-29'
+  as_of_date: '2026-12-06'
   leaders_aggregate_revenue_usd_m: 3.35
   leaders_median_yoy_growth: -0.3734
   leaders_sampled: 2

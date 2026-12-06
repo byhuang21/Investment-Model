@@ -1,39 +1,19 @@
-last_scanned_at: '2026-11-29'
+last_scanned_at: '2026-12-06'
 total_signals: 22
-new_signals_count: 15
+new_signals_count: 12
 signals:
-- slug: naics_238290
-  name: Other Building Equipment Contractors (NAICS 238290)
-  source: USASPENDING_NAICS
-  headline_metric: +134.1% YoY ($787M TTM)
-  rationale: 联邦政府采购门类 NAICS 238290 近 12 个月合同额由 $336M 跃升至 $787M（同比 +134.1%）。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
-  status: NEW
-  metrics:
-    ttm_award_usd_m: 786.86
-    prior_ttm_award_usd_m: 336.1
-    yoy_growth: 1.3411
-  sec_keywords: []
-  usaspending_keywords: []
-  naics_codes:
-  - '238290'
-  sic_codes: []
-  discovered_tickers: []
-  profit_pool_description: 美国联邦采购门类 NAICS 238290（Other Building Equipment Contractors）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +134.1%，需核查是否源于技术代际切换或政策刚需
 - slug: naics_325180
   name: Other Basic Inorganic Chemical Manufacturing (NAICS 325180)
   source: USASPENDING_NAICS
-  headline_metric: +881.2% YoY ($3,109M TTM)
-  rationale: 联邦政府采购门类 NAICS 325180 近 12 个月合同额由 $317M 跃升至 $3,109M（同比 +881.2%）。
+  headline_metric: +817.6% YoY ($3,102M TTM)
+  rationale: 联邦政府采购门类 NAICS 325180 近 12 个月合同额由 $338M 跃升至 $3,102M（同比 +817.6%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
-    ttm_award_usd_m: 3109.3
-    prior_ttm_award_usd_m: 316.9
-    yoy_growth: 8.8116
+    ttm_award_usd_m: 3102.09
+    prior_ttm_award_usd_m: 338.05
+    yoy_growth: 8.1764
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -41,20 +21,20 @@ signals:
   sic_codes: []
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 325180（Other Basic Inorganic Chemical Manufacturing）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +881.2%，需核查是否源于技术代际切换或政策刚需
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +817.6%，需核查是否源于技术代际切换或政策刚需
 - slug: naics_331491
   name: Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding
     (NAICS 331491)
   source: USASPENDING_NAICS
-  headline_metric: +126.2% YoY ($1,096M TTM)
-  rationale: 联邦政府采购门类 NAICS 331491 近 12 个月合同额由 $484M 跃升至 $1,096M（同比 +126.2%）。
+  headline_metric: +131.4% YoY ($1,098M TTM)
+  rationale: 联邦政府采购门类 NAICS 331491 近 12 个月合同额由 $474M 跃升至 $1,098M（同比 +131.4%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
-    ttm_award_usd_m: 1095.65
-    prior_ttm_award_usd_m: 484.36
-    yoy_growth: 1.262
+    ttm_award_usd_m: 1097.73
+    prior_ttm_award_usd_m: 474.37
+    yoy_growth: 1.3141
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -63,19 +43,39 @@ signals:
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 331491（Nonferrous Metal (except Copper and
     Aluminum) Rolling, Drawing, and Extruding）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +126.2%，需核查是否源于技术代际切换或政策刚需
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +131.4%，需核查是否源于技术代际切换或政策刚需
+- slug: naics_332410
+  name: Power Boiler and Heat Exchanger Manufacturing (NAICS 332410)
+  source: USASPENDING_NAICS
+  headline_metric: +339.0% YoY ($2,202M TTM)
+  rationale: 联邦政府采购门类 NAICS 332410 近 12 个月合同额由 $502M 跃升至 $2,202M（同比 +339.0%）。
+  discovered_at: '2026-12-06'
+  last_seen_at: '2026-12-06'
+  status: NEW
+  metrics:
+    ttm_award_usd_m: 2201.59
+    prior_ttm_award_usd_m: 501.53
+    yoy_growth: 3.3897
+  sec_keywords: []
+  usaspending_keywords: []
+  naics_codes:
+  - '332410'
+  sic_codes: []
+  discovered_tickers: []
+  profit_pool_description: 美国联邦采购门类 NAICS 332410（Power Boiler and Heat Exchanger Manufacturing）的存量财政与基础设施预算池
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +339.0%，需核查是否源于技术代际切换或政策刚需
 - slug: naics_334210
   name: Telephone Apparatus Manufacturing (NAICS 334210)
   source: USASPENDING_NAICS
-  headline_metric: +123.1% YoY ($1,348M TTM)
-  rationale: 联邦政府采购门类 NAICS 334210 近 12 个月合同额由 $604M 跃升至 $1,348M（同比 +123.1%）。
+  headline_metric: +141.5% YoY ($1,446M TTM)
+  rationale: 联邦政府采购门类 NAICS 334210 近 12 个月合同额由 $599M 跃升至 $1,446M（同比 +141.5%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
-    ttm_award_usd_m: 1347.9
-    prior_ttm_award_usd_m: 604.11
-    yoy_growth: 1.2312
+    ttm_award_usd_m: 1445.99
+    prior_ttm_award_usd_m: 598.82
+    yoy_growth: 1.4147
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -83,19 +83,19 @@ signals:
   sic_codes: []
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 334210（Telephone Apparatus Manufacturing）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +123.1%，需核查是否源于技术代际切换或政策刚需
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +141.5%，需核查是否源于技术代际切换或政策刚需
 - slug: naics_541711
   name: Research and Development in Biotechnology (NAICS 541711)
   source: USASPENDING_NAICS
   headline_metric: +161.1% YoY ($1,321M TTM)
   rationale: 联邦政府采购门类 NAICS 541711 近 12 个月合同额由 $506M 跃升至 $1,321M（同比 +161.1%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
     ttm_award_usd_m: 1321.45
-    prior_ttm_award_usd_m: 506.18
-    yoy_growth: 1.6106
+    prior_ttm_award_usd_m: 506.16
+    yoy_growth: 1.6107
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -107,15 +107,15 @@ signals:
 - slug: naics_621999
   name: All Other Miscellaneous Ambulatory Health Care Services (NAICS 621999)
   source: USASPENDING_NAICS
-  headline_metric: +111.2% YoY ($536M TTM)
-  rationale: 联邦政府采购门类 NAICS 621999 近 12 个月合同额由 $254M 跃升至 $536M（同比 +111.2%）。
+  headline_metric: +118.8% YoY ($557M TTM)
+  rationale: 联邦政府采购门类 NAICS 621999 近 12 个月合同额由 $255M 跃升至 $557M（同比 +118.8%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
-    ttm_award_usd_m: 535.51
-    prior_ttm_award_usd_m: 253.52
-    yoy_growth: 1.1123
+    ttm_award_usd_m: 557.15
+    prior_ttm_award_usd_m: 254.62
+    yoy_growth: 1.1882
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -124,56 +124,18 @@ signals:
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 621999（All Other Miscellaneous Ambulatory
     Health Care Services）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +111.2%，需核查是否源于技术代际切换或政策刚需
-- slug: sic_2834
-  name: Pharmaceutical Preparations (SIC 2834)
-  source: SEC_S1_CLUSTER
-  headline_metric: 17 家公司 180天递交 S-1
-  rationale: 近 180 天共有 17 家独立企业在 SIC 2834 下密集递交 S-1 IPO 招股书（含 Atrium Therapeutics,
-    Inc.  (RNA)  (CIK 0002093101)、Kalohexis, Inc.  (CIK 0002135148)、BIOVIE INC.  (BIVI,
-    BIVIW)  (CIK 0001580149)）。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
-  status: PROMOTED
-  metrics:
-    unique_s1_filers_180d: 17
-    sample_filers:
-    - Atrium Therapeutics, Inc.  (RNA)  (CIK 0002093101)
-    - Kalohexis, Inc.  (CIK 0002135148)
-    - BIOVIE INC.  (BIVI, BIVIW)  (CIK 0001580149)
-    - Regen BioPharma Inc  (RGBP, RGBPP)  (CIK 0001589150)
-    - Aptevo Therapeutics Inc.  (APVO)  (CIK 0001671584)
-  sec_keywords: []
-  usaspending_keywords: []
-  naics_codes: []
-  sic_codes:
-  - '2834'
-  discovered_tickers:
-  - RNA
-  - BIVI
-  - RGBP
-  - APVO
-  - BRBM
-  - SBFM
-  - RZRA
-  - GOVX
-  - NUOX
-  - IMNN
-  profit_pool_description: 一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 17 家独立公司集中 IPO，往往映射细分赛道商业化拐点
-  auto_enrolled: true
-  promoted_at: '2026-11-29'
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +118.8%，需核查是否源于技术代际切换或政策刚需
 - slug: sic_2836
   name: Biological Products (Biotech) (SIC 2836)
   source: SEC_S1_CLUSTER
-  headline_metric: 7 家公司 180天递交 S-1
-  rationale: 近 180 天共有 7 家独立企业在 SIC 2836 下密集递交 S-1 IPO 招股书（含 Alopexx, Inc.  (CIK 0001880995)、Inmune
+  headline_metric: 5 家公司 180天递交 S-1
+  rationale: 近 180 天共有 5 家独立企业在 SIC 2836 下密集递交 S-1 IPO 招股书（含 Alopexx, Inc.  (CIK 0001880995)、Inmune
     Bio Inc.  (INMB)  (CIK 0001711754)、EXOZYMES INC.  (EXOZ)  (CIK 0002010788)）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
-    unique_s1_filers_180d: 7
+    unique_s1_filers_180d: 5
     sample_filers:
     - Alopexx, Inc.  (CIK 0001880995)
     - Inmune Bio Inc.  (INMB)  (CIK 0001711754)
@@ -190,52 +152,76 @@ signals:
   - EXOZ
   - BBTX
   - GRML
-  - LYCA
-  - BCAB
   profit_pool_description: 一级市场资本密集涌入的 SIC 2836（Biological Products (Biotech)）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 7 家独立公司集中 IPO，往往映射细分赛道商业化拐点
-- slug: sic_3760
-  name: Guided Missiles & Space Vehicles (SIC 3760)
+  demand_innovation_hypothesis: 180 天内出现 5 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+- slug: sic_3674
+  name: Semiconductors & Related Devices (SIC 3674)
   source: SEC_S1_CLUSTER
   headline_metric: 3 家公司 180天递交 S-1
-  rationale: 近 180 天共有 3 家独立企业在 SIC 3760 下密集递交 S-1 IPO 招股书（含 Rothe Development, Inc.  (CIK
-    0002108671)、NON INVASIVE MONITORING SYSTEMS INC /FL/  (NIMU)  (CIK 0000720762)、Helio
-    Corp /FL/  (HLEO)  (CIK 0001953988)）。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  rationale: 近 180 天共有 3 家独立企业在 SIC 3674 下密集递交 S-1 IPO 招股书（含 Palomino Laboratories
+    Inc.  (PALX)  (CIK 0001938569)、Guerrilla RF, Inc.  (GUER)  (CIK 0001832487)、MOBIX
+    LABS, INC  (MOBX, MOBXW)  (CIK 0001855467)）。
+  discovered_at: '2026-12-06'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
     unique_s1_filers_180d: 3
     sample_filers:
-    - Rothe Development, Inc.  (CIK 0002108671)
-    - NON INVASIVE MONITORING SYSTEMS INC /FL/  (NIMU)  (CIK 0000720762)
-    - Helio Corp /FL/  (HLEO)  (CIK 0001953988)
+    - Palomino Laboratories Inc.  (PALX)  (CIK 0001938569)
+    - Guerrilla RF, Inc.  (GUER)  (CIK 0001832487)
+    - MOBIX LABS, INC  (MOBX, MOBXW)  (CIK 0001855467)
   sec_keywords: []
   usaspending_keywords: []
   naics_codes: []
   sic_codes:
-  - '3760'
+  - '3674'
   discovered_tickers:
-  - RDEV
-  - NIMU
-  - HLEO
-  profit_pool_description: 一级市场资本密集涌入的 SIC 3760（Guided Missiles & Space Vehicles）细分行业集群
+  - PALX
+  - GUER
+  - MOBX
+  profit_pool_description: 一级市场资本密集涌入的 SIC 3674（Semiconductors & Related Devices）细分行业集群
+  demand_innovation_hypothesis: 180 天内出现 3 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+- slug: sic_7371
+  name: Custom Computer Programming Services (SIC 7371)
+  source: SEC_S1_CLUSTER
+  headline_metric: 3 家公司 180天递交 S-1
+  rationale: 近 180 天共有 3 家独立企业在 SIC 7371 下密集递交 S-1 IPO 招股书（含 ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK
+    0001985554)、Tattvance Corp  (CIK 0002153476)、Cycurion, Inc.  (CYCU, CYCUW)  (CIK
+    0001868419)）。
+  discovered_at: '2026-12-06'
+  last_seen_at: '2026-12-06'
+  status: NEW
+  metrics:
+    unique_s1_filers_180d: 3
+    sample_filers:
+    - ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK 0001985554)
+    - Tattvance Corp  (CIK 0002153476)
+    - Cycurion, Inc.  (CYCU, CYCUW)  (CIK 0001868419)
+  sec_keywords: []
+  usaspending_keywords: []
+  naics_codes: []
+  sic_codes:
+  - '7371'
+  discovered_tickers:
+  - ADVI
+  - CYCU
+  profit_pool_description: 一级市场资本密集涌入的 SIC 7371（Custom Computer Programming Services）细分行业集群
   demand_innovation_hypothesis: 180 天内出现 3 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: sic_7372
   name: Prepackaged Software (Enterprise SaaS) (SIC 7372)
   source: SEC_S1_CLUSTER
-  headline_metric: 10 家公司 180天递交 S-1
-  rationale: 近 180 天共有 10 家独立企业在 SIC 7372 下密集递交 S-1 IPO 招股书（含 DarkPulse, Inc.  (DPLS)  (CIK
-    0000866439)、BIO KEY INTERNATIONAL INC  (BKYI)  (CIK 0001019034)、Zeno42 Inc.  (CIK
-    0002136881)）。
+  headline_metric: 8 家公司 180天递交 S-1
+  rationale: 近 180 天共有 8 家独立企业在 SIC 7372 下密集递交 S-1 IPO 招股书（含 BIO KEY INTERNATIONAL
+    INC  (BKYI)  (CIK 0001019034)、DarkPulse, Inc.  (DPLS)  (CIK 0000866439)、Zeno42
+    Inc.  (CIK 0002136881)）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
-    unique_s1_filers_180d: 10
+    unique_s1_filers_180d: 8
     sample_filers:
-    - DarkPulse, Inc.  (DPLS)  (CIK 0000866439)
     - BIO KEY INTERNATIONAL INC  (BKYI)  (CIK 0001019034)
+    - DarkPulse, Inc.  (DPLS)  (CIK 0000866439)
     - Zeno42 Inc.  (CIK 0002136881)
     - Glow Holdings, Inc.  (GLOH)  (CIK 0001114859)
     - Anthropic, PBC  (ANT)  (CIK 0002130357)
@@ -245,48 +231,16 @@ signals:
   sic_codes:
   - '7372'
   discovered_tickers:
-  - DPLS
   - BKYI
+  - DPLS
   - ZENO
   - GLOH
   - ANT
   - NSCL
   - XLAB
   - PARA
-  - EAXR
   profit_pool_description: 一级市场资本密集涌入的 SIC 7372（Prepackaged Software (Enterprise SaaS)）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 10 家独立公司集中 IPO，往往映射细分赛道商业化拐点
-- slug: sic_7374
-  name: Computer Processing & Cloud Infrastructure (SIC 7374)
-  source: SEC_S1_CLUSTER
-  headline_metric: 5 家公司 180天递交 S-1
-  rationale: 近 180 天共有 5 家独立企业在 SIC 7374 下密集递交 S-1 IPO 招股书（含 AUDDIA INC.  (AUUD)  (CIK
-    0001554818)、SeeQC, Inc.  (SEQC)  (CIK 0001779977)、Onfolio Holdings, Inc  (ONFO,
-    ONFOP, ONFOW)  (CIK 0001825452)）。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
-  status: NEW
-  metrics:
-    unique_s1_filers_180d: 5
-    sample_filers:
-    - AUDDIA INC.  (AUUD)  (CIK 0001554818)
-    - SeeQC, Inc.  (SEQC)  (CIK 0001779977)
-    - Onfolio Holdings, Inc  (ONFO, ONFOP, ONFOW)  (CIK 0001825452)
-    - POWERDYNE INTERNATIONAL, INC.  (PWDY)  (CIK 0001435617)
-    - AIAI Holdings Corp  (AIAI)  (CIK 0002096362)
-  sec_keywords: []
-  usaspending_keywords: []
-  naics_codes: []
-  sic_codes:
-  - '7374'
-  discovered_tickers:
-  - AUUD
-  - SEQC
-  - ONFO
-  - PWDY
-  - AIAI
-  profit_pool_description: 一级市场资本密集涌入的 SIC 7374（Computer Processing & Cloud Infrastructure）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 5 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+  demand_innovation_hypothesis: 180 天内出现 8 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: autonomous_freight_logistics
   name: 无人货运与自动驾驶物流
   source: CROSS_SECTOR_PROBE
@@ -294,7 +248,7 @@ signals:
   rationale: 跨行业探测关键词（autonomous trucking, autonomous freight）在近 180 天命中 18 条 SEC
     8-K/S-1 公告，识别出 7 只美股关联标的。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
   status: NEW
   metrics:
     sec_filings_180d: 18
@@ -315,6 +269,195 @@ signals:
   - TFIN
   profit_pool_description: 北美干线卡车运输与矿区港口封闭场景的高人力成本池
   demand_innovation_hypothesis: L4 干线无人卡车进入商业化无安全员试运营，单公里成本具结构性优势
+- slug: grid_scale_battery_storage
+  name: 电网级储能与微电网调峰
+  source: CROSS_SECTOR_PROBE
+  headline_metric: 18 条 SEC 180天公告
+  rationale: 跨行业探测关键词（utility-scale battery storage, grid-scale energy storage）在近
+    180 天命中 18 条 SEC 8-K/S-1 公告，识别出 9 只美股关联标的。
+  discovered_at: '2026-11-25'
+  last_seen_at: '2026-12-06'
+  status: PROMOTED
+  metrics:
+    sec_filings_180d: 18
+  sec_keywords:
+  - utility-scale battery storage
+  - grid-scale energy storage
+  usaspending_keywords:
+  - battery energy storage
+  - microgrid
+  naics_codes: []
+  sic_codes: []
+  discovered_tickers:
+  - CNTM
+  - ARRY
+  - BAM
+  - OSPR
+  - IRHO
+  - LSTM
+  - NRGV
+  - AETN
+  - LAC
+  profit_pool_description: 风光并网波动与 AI 数据中心用电峰值催生的千亿级电力调峰池
+  demand_innovation_hypothesis: LFP 储能度电成本跌破燃机调峰线，公用事业与园区进入强制配储周期
+  auto_enrolled: true
+  promoted_at: '2026-12-06'
+- slug: humanoid_industrial_robotics
+  name: 人形与工业协作机器人
+  source: CROSS_SECTOR_PROBE
+  headline_metric: 39 条 SEC 180天公告
+  rationale: 跨行业探测关键词（humanoid robot, warehouse robotics）在近 180 天命中 39 条 SEC 8-K/S-1
+    公告，识别出 11 只美股关联标的。
+  discovered_at: '2026-11-25'
+  last_seen_at: '2026-12-06'
+  status: PROMOTED
+  metrics:
+    sec_filings_180d: 39
+  sec_keywords:
+  - humanoid robot
+  - warehouse robotics
+  usaspending_keywords:
+  - autonomous robotics
+  naics_codes: []
+  sic_codes: []
+  discovered_tickers:
+  - AGLT
+  - FFAI
+  - VTIX
+  - DIOD
+  - FFR
+  - CRNC
+  - INOD
+  - NTWO
+  - NXNT
+  - UUUU
+  - KULR
+  profit_pool_description: 全球制造业与仓储物流人工替代的万亿级劳动力成本存量池
+  demand_innovation_hypothesis: 端到端具身智能模型突破泛化瓶颈，推动工业与物流机器人规模商业化
+  auto_enrolled: true
+  promoted_at: '2026-12-06'
+- slug: next_gen_geothermal_baseload
+  name: 新一代增强地热基荷能源
+  source: CROSS_SECTOR_PROBE
+  headline_metric: 19 条 SEC 180天公告
+  rationale: 跨行业探测关键词（enhanced geothermal, geothermal power purchase）在近 180 天命中 19
+    条 SEC 8-K/S-1 公告，识别出 8 只美股关联标的。
+  discovered_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
+  status: PROMOTED
+  metrics:
+    sec_filings_180d: 19
+  sec_keywords:
+  - enhanced geothermal
+  - geothermal power purchase
+  usaspending_keywords:
+  - geothermal energy
+  naics_codes: []
+  sic_codes: []
+  discovered_tickers:
+  - FRVO
+  - ORA
+  - BOOM
+  - LBRT
+  - BKR
+  - NBR
+  - SLB
+  - WHK
+  profit_pool_description: 24/7 零碳基荷电力与超大规模数据中心长期购电协议市场
+  demand_innovation_hypothesis: 水平钻井压裂技术跨界应用于深层地热，解锁可复制的全天候清洁基荷
+  auto_enrolled: true
+  promoted_at: '2026-12-06'
+- slug: specialty_fast_casual_consumer
+  name: 高坪效连锁餐饮与功能饮品
+  source: CROSS_SECTOR_PROBE
+  headline_metric: 18 条 SEC 180天公告
+  rationale: 跨行业探测关键词（same-restaurant sales, energy drink distribution）在近 180 天命中
+    18 条 SEC 8-K/S-1 公告，识别出 6 只美股关联标的。
+  discovered_at: '2026-11-29'
+  last_seen_at: '2026-12-06'
+  status: NEW
+  metrics:
+    sec_filings_180d: 18
+  sec_keywords:
+  - same-restaurant sales
+  - energy drink distribution
+  usaspending_keywords: []
+  naics_codes: []
+  sic_codes: []
+  discovered_tickers:
+  - FWRG
+  - CAVA
+  - DIN
+  - DRI
+  - PTLO
+  - WEN
+  profit_pool_description: 北美万亿级高频餐饮与健康功能饮料存量消费池
+  demand_innovation_hypothesis: 单店 UE 极优的垂直连锁与健康无糖功能饮品通过跨区域展店实现长坡厚雪复利
+- slug: sic_2834
+  name: Pharmaceutical Preparations (SIC 2834)
+  source: SEC_S1_CLUSTER
+  headline_metric: 16 家公司 180天递交 S-1
+  rationale: 近 180 天共有 16 家独立企业在 SIC 2834 下密集递交 S-1 IPO 招股书（含 GeoVax Labs, Inc.  (GOVX)  (CIK
+    0000832489)、Atrium Therapeutics, Inc.  (RNA)  (CIK 0002093101)、Kalohexis, Inc.  (CIK
+    0002135148)）。
+  discovered_at: '2026-11-25'
+  last_seen_at: '2026-12-06'
+  status: PROMOTED
+  metrics:
+    unique_s1_filers_180d: 16
+    sample_filers:
+    - GeoVax Labs, Inc.  (GOVX)  (CIK 0000832489)
+    - Atrium Therapeutics, Inc.  (RNA)  (CIK 0002093101)
+    - Kalohexis, Inc.  (CIK 0002135148)
+    - BIOVIE INC.  (BIVI, BIVIW)  (CIK 0001580149)
+    - Regen BioPharma Inc  (RGBP, RGBPP)  (CIK 0001589150)
+  sec_keywords: []
+  usaspending_keywords: []
+  naics_codes: []
+  sic_codes:
+  - '2834'
+  discovered_tickers:
+  - GOVX
+  - RNA
+  - BIVI
+  - RGBP
+  - APVO
+  - BRBM
+  - SBFM
+  - RZRA
+  - NUOX
+  - IMNN
+  profit_pool_description: 一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群
+  demand_innovation_hypothesis: 180 天内出现 16 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+- slug: sic_3841
+  name: Surgical & Medical Instruments (SIC 3841)
+  source: SEC_S1_CLUSTER
+  headline_metric: 4 家公司 180天递交 S-1
+  rationale: 近 180 天共有 4 家独立企业在 SIC 3841 下密集递交 S-1 IPO 招股书（含 Encore Medical, Inc.  (EMI)  (CIK
+    0001838003)、BIOTRICITY INC.  (BTCY)  (CIK 0001630113)、Medline Inc.  (MDLN)  (CIK
+    0002046386)）。
+  discovered_at: '2026-11-25'
+  last_seen_at: '2026-12-06'
+  status: PROMOTED
+  metrics:
+    unique_s1_filers_180d: 4
+    sample_filers:
+    - Encore Medical, Inc.  (EMI)  (CIK 0001838003)
+    - BIOTRICITY INC.  (BTCY)  (CIK 0001630113)
+    - Medline Inc.  (MDLN)  (CIK 0002046386)
+    - INTERPACE BIOSCIENCES, INC.  (IDXG)  (CIK 0001054102)
+  sec_keywords: []
+  usaspending_keywords: []
+  naics_codes: []
+  sic_codes:
+  - '3841'
+  discovered_tickers:
+  - EMI
+  - BTCY
+  - MDLN
+  - IDXG
+  profit_pool_description: 一级市场资本密集涌入的 SIC 3841（Surgical & Medical Instruments）细分行业集群
+  demand_innovation_hypothesis: 180 天内出现 4 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: commercial_space_launch_leo
   name: 商业航天发射与低轨卫星
   source: CROSS_SECTOR_PROBE
@@ -348,186 +491,6 @@ signals:
   demand_innovation_hypothesis: 可回收火箭将单位载荷成本压低一个数量级，解锁直连手机与国防低轨星座
   auto_enrolled: true
   promoted_at: '2026-11-29'
-- slug: grid_scale_battery_storage
-  name: 电网级储能与微电网调峰
-  source: CROSS_SECTOR_PROBE
-  headline_metric: 19 条 SEC 180天公告
-  rationale: 跨行业探测关键词（utility-scale battery storage, grid-scale energy storage）在近
-    180 天命中 19 条 SEC 8-K/S-1 公告，识别出 9 只美股关联标的。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
-  status: NEW
-  metrics:
-    sec_filings_180d: 19
-  sec_keywords:
-  - utility-scale battery storage
-  - grid-scale energy storage
-  usaspending_keywords:
-  - battery energy storage
-  - microgrid
-  naics_codes: []
-  sic_codes: []
-  discovered_tickers:
-  - CNTM
-  - ARRY
-  - BAM
-  - OSPR
-  - SPCX
-  - IRHO
-  - NRGV
-  - AETN
-  - LAC
-  profit_pool_description: 风光并网波动与 AI 数据中心用电峰值催生的千亿级电力调峰池
-  demand_innovation_hypothesis: LFP 储能度电成本跌破燃机调峰线，公用事业与园区进入强制配储周期
-- slug: humanoid_industrial_robotics
-  name: 人形与工业协作机器人
-  source: CROSS_SECTOR_PROBE
-  headline_metric: 37 条 SEC 180天公告
-  rationale: 跨行业探测关键词（humanoid robot, warehouse robotics）在近 180 天命中 37 条 SEC 8-K/S-1
-    公告，识别出 9 只美股关联标的。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
-  status: NEW
-  metrics:
-    sec_filings_180d: 37
-  sec_keywords:
-  - humanoid robot
-  - warehouse robotics
-  usaspending_keywords:
-  - autonomous robotics
-  naics_codes: []
-  sic_codes: []
-  discovered_tickers:
-  - AGLT
-  - FFAI
-  - VTIX
-  - DIOD
-  - FFR
-  - INOD
-  - NTWO
-  - UUUU
-  - KULR
-  profit_pool_description: 全球制造业与仓储物流人工替代的万亿级劳动力成本存量池
-  demand_innovation_hypothesis: 端到端具身智能模型突破泛化瓶颈，推动工业与物流机器人规模商业化
-- slug: next_gen_geothermal_baseload
-  name: 新一代增强地热基荷能源
-  source: CROSS_SECTOR_PROBE
-  headline_metric: 17 条 SEC 180天公告
-  rationale: 跨行业探测关键词（enhanced geothermal, geothermal power purchase）在近 180 天命中 17
-    条 SEC 8-K/S-1 公告，识别出 8 只美股关联标的。
-  discovered_at: '2026-11-29'
-  last_seen_at: '2026-11-29'
-  status: NEW
-  metrics:
-    sec_filings_180d: 17
-  sec_keywords:
-  - enhanced geothermal
-  - geothermal power purchase
-  usaspending_keywords:
-  - geothermal energy
-  naics_codes: []
-  sic_codes: []
-  discovered_tickers:
-  - FRVO
-  - BOOM
-  - LBRT
-  - BKR
-  - NBR
-  - ORA
-  - SLB
-  - WHK
-  profit_pool_description: 24/7 零碳基荷电力与超大规模数据中心长期购电协议市场
-  demand_innovation_hypothesis: 水平钻井压裂技术跨界应用于深层地热，解锁可复制的全天候清洁基荷
-- slug: specialty_fast_casual_consumer
-  name: 高坪效连锁餐饮与功能饮品
-  source: CROSS_SECTOR_PROBE
-  headline_metric: 19 条 SEC 180天公告
-  rationale: 跨行业探测关键词（same-restaurant sales, energy drink distribution）在近 180 天命中
-    19 条 SEC 8-K/S-1 公告，识别出 6 只美股关联标的。
-  discovered_at: '2026-11-29'
-  last_seen_at: '2026-11-29'
-  status: NEW
-  metrics:
-    sec_filings_180d: 19
-  sec_keywords:
-  - same-restaurant sales
-  - energy drink distribution
-  usaspending_keywords: []
-  naics_codes: []
-  sic_codes: []
-  discovered_tickers:
-  - FWRG
-  - CAVA
-  - DIN
-  - DRI
-  - PTLO
-  - WEN
-  profit_pool_description: 北美万亿级高频餐饮与健康功能饮料存量消费池
-  demand_innovation_hypothesis: 单店 UE 极优的垂直连锁与健康无糖功能饮品通过跨区域展店实现长坡厚雪复利
-- slug: synthetic_biology_gene_editing
-  name: 基因编辑与合成生物制造
-  source: CROSS_SECTOR_PROBE
-  headline_metric: 45 条 SEC 180天公告
-  rationale: 跨行业探测关键词（CRISPR gene editing, synthetic biology）在近 180 天命中 45 条 SEC 8-K/S-1
-    公告，识别出 14 只美股关联标的。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
-  status: PROMOTED
-  metrics:
-    sec_filings_180d: 45
-  sec_keywords:
-  - CRISPR gene editing
-  - synthetic biology
-  usaspending_keywords:
-  - biomanufacturing
-  naics_codes: []
-  sic_codes: []
-  discovered_tickers:
-  - NTLA
-  - MGX
-  - SCTX
-  - ALLO
-  - ABSI
-  - CNTM
-  - EXOZ
-  - AZTA
-  - AZTR
-  - DNA
-  - ENHA
-  - OBX
-  profit_pool_description: 罕见病根治型疗法与高附加值生物基材料替代池
-  demand_innovation_hypothesis: 体内递送技术与 AI 蛋白设计突破研发成功率瓶颈，商业化产品开始放量
-  auto_enrolled: true
-  promoted_at: '2026-11-29'
-- slug: sic_3841
-  name: Surgical & Medical Instruments (SIC 3841)
-  source: SEC_S1_CLUSTER
-  headline_metric: 4 家公司 180天递交 S-1
-  rationale: 近 180 天共有 4 家独立企业在 SIC 3841 下密集递交 S-1 IPO 招股书（含 BIOTRICITY INC.  (BTCY)  (CIK
-    0001630113)、Medline Inc.  (MDLN)  (CIK 0002046386)、Encore Medical, Inc.  (EMI)  (CIK
-    0001838003)）。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-11-29'
-  status: PROMOTED
-  metrics:
-    unique_s1_filers_180d: 4
-    sample_filers:
-    - BIOTRICITY INC.  (BTCY)  (CIK 0001630113)
-    - Medline Inc.  (MDLN)  (CIK 0002046386)
-    - Encore Medical, Inc.  (EMI)  (CIK 0001838003)
-    - INTERPACE BIOSCIENCES, INC.  (IDXG)  (CIK 0001054102)
-  sec_keywords: []
-  usaspending_keywords: []
-  naics_codes: []
-  sic_codes:
-  - '3841'
-  discovered_tickers:
-  - BTCY
-  - MDLN
-  - EMI
-  - IDXG
-  profit_pool_description: 一级市场资本密集涌入的 SIC 3841（Surgical & Medical Instruments）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 4 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: edge_ai_silicon_photonics
   name: 端侧 AI 芯片与硅光互联
   source: CROSS_SECTOR_PROBE
@@ -632,3 +595,38 @@ signals:
   demand_innovation_hypothesis: 骨科、腔镜与血管介入机器人渗透率爬坡，形成设备装机+耗材复购飞轮
   auto_enrolled: true
   promoted_at: '2026-11-25'
+- slug: synthetic_biology_gene_editing
+  name: 基因编辑与合成生物制造
+  source: CROSS_SECTOR_PROBE
+  headline_metric: 45 条 SEC 180天公告
+  rationale: 跨行业探测关键词（CRISPR gene editing, synthetic biology）在近 180 天命中 45 条 SEC 8-K/S-1
+    公告，识别出 14 只美股关联标的。
+  discovered_at: '2026-11-25'
+  last_seen_at: '2026-11-29'
+  status: PROMOTED
+  metrics:
+    sec_filings_180d: 45
+  sec_keywords:
+  - CRISPR gene editing
+  - synthetic biology
+  usaspending_keywords:
+  - biomanufacturing
+  naics_codes: []
+  sic_codes: []
+  discovered_tickers:
+  - NTLA
+  - MGX
+  - SCTX
+  - ALLO
+  - ABSI
+  - CNTM
+  - EXOZ
+  - AZTA
+  - AZTR
+  - DNA
+  - ENHA
+  - OBX
+  profit_pool_description: 罕见病根治型疗法与高附加值生物基材料替代池
+  demand_innovation_hypothesis: 体内递送技术与 AI 蛋白设计突破研发成功率瓶颈，商业化产品开始放量
+  auto_enrolled: true
+  promoted_at: '2026-11-29'
