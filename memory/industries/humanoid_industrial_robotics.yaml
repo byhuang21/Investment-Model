@@ -2,7 +2,7 @@ slug: humanoid_industrial_robotics
 name: 人形与工业协作机器人
 status: ACTIVE
 created_at: '2026-12-06'
-last_scanned_at: '2026-12-06'
+last_scanned_at: '2026-12-14'
 last_state_change_at: '2026-12-06'
 thesis_snapshot:
   profit_pool_description: 全球制造业与仓储物流人工替代的万亿级劳动力成本存量池
@@ -41,6 +41,7 @@ candidate_tickers:
 - NXNT
 - UUUU
 - KULR
+- CE
 history:
 - date: '2026-12-06'
   event: AUTO_ENROLLED_DORMANT
@@ -55,13 +56,13 @@ history:
     sector_yoy (166.7% >= 25%); sec_cluster_180d (39 >= 3)'
 latest_radar_snapshot:
   slug: humanoid_industrial_robotics
-  as_of_date: '2026-12-06'
+  as_of_date: '2026-12-14'
   leaders_aggregate_revenue_usd_m: 1781.98
   leaders_median_yoy_growth: 1.6667
   leaders_sampled: 3
   usaspending_12m_award_usd_m: 8.53
   usaspending_yoy_growth: -0.0415
-  sec_cluster_filings_180d: 39
+  sec_cluster_filings_180d: 40
   sec_discovered_tickers:
   - AGLT
   - FFAI
@@ -69,6 +70,7 @@ latest_radar_snapshot:
   - DIOD
   - FFR
   - TSLA
+  - CE
   - CRNC
   - INOD
   - NTWO

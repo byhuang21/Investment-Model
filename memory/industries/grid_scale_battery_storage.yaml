@@ -2,7 +2,7 @@ slug: grid_scale_battery_storage
 name: 电网级储能与微电网调峰
 status: ACTIVE
 created_at: '2026-12-06'
-last_scanned_at: '2026-12-06'
+last_scanned_at: '2026-12-14'
 last_state_change_at: '2026-12-06'
 thesis_snapshot:
   profit_pool_description: 风光并网波动与 AI 数据中心用电峰值催生的千亿级电力调峰池
@@ -40,6 +40,7 @@ candidate_tickers:
 - NRGV
 - AETN
 - LAC
+- MWH
 history:
 - date: '2026-12-06'
   event: AUTO_ENROLLED_DORMANT
@@ -54,20 +55,20 @@ history:
     sec_cluster_180d (18 >= 3)'
 latest_radar_snapshot:
   slug: grid_scale_battery_storage
-  as_of_date: '2026-12-06'
+  as_of_date: '2026-12-14'
   leaders_aggregate_revenue_usd_m: 5564.61
   leaders_median_yoy_growth: 0.1715
   leaders_sampled: 3
-  usaspending_12m_award_usd_m: 92.79
-  usaspending_yoy_growth: -0.6208
-  sec_cluster_filings_180d: 18
+  usaspending_12m_award_usd_m: 100.76
+  usaspending_yoy_growth: -0.5744
+  sec_cluster_filings_180d: 19
   sec_discovered_tickers:
   - CNTM
   - ARRY
   - BAM
-  - OSPR
-  - IRHO
+  - MWH
   - LSTM
+  - IRHO
   - NRGV
   - AETN
   - LAC

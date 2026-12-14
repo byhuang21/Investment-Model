@@ -1,0 +1,66 @@
+slug: specialty_fast_casual_consumer
+name: 高坪效连锁餐饮与功能饮品
+status: ACTIVE
+created_at: '2026-12-14'
+last_scanned_at: '2026-12-14'
+last_state_change_at: '2026-12-14'
+thesis_snapshot:
+  profit_pool_description: 北美万亿级高频餐饮与健康功能饮料存量消费池
+  demand_innovation_hypothesis: 单店 UE 极优的垂直连锁与健康无糖功能饮品通过跨区域展店实现长坡厚雪复利
+  winner_take_all_dynamics: Pending Layer 1/3 human thesis refinement.
+signals:
+  sec_keywords:
+  - same-restaurant sales
+  - energy drink distribution
+  sic_codes: []
+  naics_codes: []
+  usaspending_keywords: []
+  bellwether_mentions: []
+awaken_conditions:
+  min_leaders_aggregate_revenue_usd_m: 1000
+  consecutive_high_growth_quarters: 2
+  min_sector_yoy_revenue_growth: 0.25
+  usaspending_12m_award_usd_m: 250
+  min_sec_cluster_filings_180d: 3
+leader_tickers:
+- FWRG
+- CAVA
+- DIN
+- DRI
+- PTLO
+candidate_tickers:
+- FWRG
+- CAVA
+- DIN
+- DRI
+- PTLO
+- WEN
+history:
+- date: '2026-12-14'
+  event: AUTO_ENROLLED_DORMANT
+  from_status: null
+  to_status: DORMANT
+  evidence: 'Enrolled blind-discovery signal (CROSS_SECTOR_PROBE: 18 条 SEC 180天公告)'
+- date: '2026-12-14'
+  event: AUTO_AWAKENED
+  from_status: DORMANT
+  to_status: ACTIVE
+  evidence: 'AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($17,850M >= $1,000M);
+    sec_cluster_180d (18 >= 3)'
+latest_radar_snapshot:
+  slug: specialty_fast_casual_consumer
+  as_of_date: '2026-12-14'
+  leaders_aggregate_revenue_usd_m: 17850.47
+  leaders_median_yoy_growth: 0.081
+  leaders_sampled: 5
+  usaspending_12m_award_usd_m: 0.0
+  usaspending_yoy_growth: null
+  sec_cluster_filings_180d: 18
+  sec_discovered_tickers:
+  - FWRG
+  - CAVA
+  - DIN
+  - DRI
+  - PTLO
+  - WEN
+  transcript_mentions: 0

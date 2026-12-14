@@ -2,7 +2,7 @@ slug: next_gen_geothermal_baseload
 name: 新一代增强地热基荷能源
 status: ACTIVE
 created_at: '2026-12-06'
-last_scanned_at: '2026-12-06'
+last_scanned_at: '2026-12-14'
 last_state_change_at: '2026-12-06'
 thesis_snapshot:
   profit_pool_description: 24/7 零碳基荷电力与超大规模数据中心长期购电协议市场
@@ -38,6 +38,7 @@ candidate_tickers:
 - NBR
 - SLB
 - WHK
+- BKV
 history:
 - date: '2026-12-06'
   event: AUTO_ENROLLED_DORMANT
@@ -52,16 +53,17 @@ history:
     sec_cluster_180d (19 >= 3)'
 latest_radar_snapshot:
   slug: next_gen_geothermal_baseload
-  as_of_date: '2026-12-06'
+  as_of_date: '2026-12-14'
   leaders_aggregate_revenue_usd_m: 35007.4
   leaders_median_yoy_growth: 0.0868
   leaders_sampled: 4
-  usaspending_12m_award_usd_m: 1.43
+  usaspending_12m_award_usd_m: 1.59
   usaspending_yoy_growth: null
-  sec_cluster_filings_180d: 19
+  sec_cluster_filings_180d: 20
   sec_discovered_tickers:
   - FRVO
   - ORA
+  - BKV
   - BOOM
   - LBRT
   - BKR

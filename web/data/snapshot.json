@@ -1,6 +1,6 @@
 {
   "env": "prod",
-  "generated_at": "2026-12-12T11:46:21.306417+00:00",
+  "generated_at": "2026-12-14T04:49:47.828378+00:00",
   "rules_version": "0.3.0",
   "rules": {
     "version": "0.3.0",
@@ -118,7 +118,7 @@
       "name": "AI 数据中心液冷与高压配电",
       "status": "ACTIVE",
       "created_at": "2026-11-24",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-10-01",
       "thesis_snapshot": {
         "profit_pool_description": "北美老旧电网升级与 AI 高密度算力机房供配电/散热改造的千亿级存量基础设施池",
@@ -179,7 +179,8 @@
         "APLD",
         "ECL",
         "GLXY",
-        "NUAI"
+        "NUAI",
+        "ADVI"
       ],
       "history": [
         {
@@ -199,22 +200,21 @@
       ],
       "latest_radar_snapshot": {
         "slug": "ai_grid_liquid_cooling",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 35022.02,
         "leaders_median_yoy_growth": 0.3508,
         "leaders_sampled": 5,
-        "usaspending_12m_award_usd_m": 364.81,
-        "usaspending_yoy_growth": 0.0342,
-        "sec_cluster_filings_180d": 133,
+        "usaspending_12m_award_usd_m": 365.37,
+        "usaspending_yoy_growth": 0.0599,
+        "sec_cluster_filings_180d": 132,
         "sec_discovered_tickers": [
           "NNBR",
           "WOR",
-          "INV",
           "XLAB",
-          "AAON",
           "APLD",
+          "INV",
+          "AAON",
           "SMCI",
-          "SPKLF",
           "AIB",
           "CC",
           "HIVE",
@@ -226,7 +226,7 @@
           "ECL",
           "GLXY",
           "NUAI",
-          "WYFI",
+          "SPKLF",
           "ADVI",
           "ALIS",
           "APUR",
@@ -236,7 +236,6 @@
           "DGXX",
           "EQIX",
           "ESI",
-          "ETN",
           "FLEX",
           "FRMM",
           "HUT",
@@ -253,6 +252,7 @@
           "VWAV",
           "WCC",
           "WKHS",
+          "WYFI",
           "ZSQR",
           "PKOH",
           "FPS"
@@ -265,7 +265,7 @@
       "name": "自主国防与低成本无人集群系统",
       "status": "ACTIVE",
       "created_at": "2026-11-24",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-10-01",
       "thesis_snapshot": {
         "profit_pool_description": "美国与盟国国防装备采购预算从昂贵传统平台向软件定义低成本无人集群迁移",
@@ -321,7 +321,8 @@
         "FAC",
         "HLSQ",
         "LTRX",
-        "GUER"
+        "GUER",
+        "AERG"
       ],
       "history": [
         {
@@ -339,29 +340,28 @@
       ],
       "latest_radar_snapshot": {
         "slug": "autonomous_defense_systems",
-        "as_of_date": "2026-12-06",
-        "leaders_aggregate_revenue_usd_m": 7066.37,
+        "as_of_date": "2026-12-14",
+        "leaders_aggregate_revenue_usd_m": 7143.33,
         "leaders_median_yoy_growth": 0.3358,
         "leaders_sampled": 3,
-        "usaspending_12m_award_usd_m": 250.34,
-        "usaspending_yoy_growth": -0.1473,
-        "sec_cluster_filings_180d": 98,
+        "usaspending_12m_award_usd_m": 241.0,
+        "usaspending_yoy_growth": -0.1881,
+        "sec_cluster_filings_180d": 95,
         "sec_discovered_tickers": [
           "ONDS",
           "VWAV",
           "PDYN",
-          "DUKR",
           "QUCY",
-          "SDCO",
           "UAVS",
           "FBDT",
           "VTOL",
           "CHGA",
           "PUSA",
+          "BHAI",
           "DFNS",
           "LYNX",
-          "BHAI",
           "LASE",
+          "AERG",
           "AMPX",
           "FAC",
           "GUER",
@@ -369,20 +369,101 @@
           "KTOS",
           "LTRX",
           "MOBX",
-          "AERG",
           "ARAI",
           "ELRY",
           "EXYN",
           "GPAT",
-          "HONA",
           "KBR",
           "KULR",
           "MKLY",
           "NEOA",
-          "NPK",
           "PRSO",
           "SWMR",
           "WRAP"
+        ],
+        "transcript_mentions": 0
+      }
+    },
+    {
+      "slug": "autonomous_freight_logistics",
+      "name": "无人货运与自动驾驶物流",
+      "status": "ACTIVE",
+      "created_at": "2026-12-14",
+      "last_scanned_at": "2026-12-14",
+      "last_state_change_at": "2026-12-14",
+      "thesis_snapshot": {
+        "profit_pool_description": "北美干线卡车运输与矿区港口封闭场景的高人力成本池",
+        "demand_innovation_hypothesis": "L4 干线无人卡车进入商业化无安全员试运营，单公里成本具结构性优势",
+        "winner_take_all_dynamics": "Pending Layer 1/3 human thesis refinement."
+      },
+      "signals": {
+        "sec_keywords": [
+          "autonomous trucking",
+          "autonomous freight"
+        ],
+        "sic_codes": [],
+        "naics_codes": [],
+        "usaspending_keywords": [
+          "autonomous ground vehicle"
+        ],
+        "bellwether_mentions": []
+      },
+      "awaken_conditions": {
+        "min_leaders_aggregate_revenue_usd_m": 1000,
+        "consecutive_high_growth_quarters": 2,
+        "min_sector_yoy_revenue_growth": 0.25,
+        "usaspending_12m_award_usd_m": 250,
+        "min_sec_cluster_filings_180d": 3
+      },
+      "leader_tickers": [
+        "TVA",
+        "AUR",
+        "SAIA",
+        "AEVA",
+        "KDK"
+      ],
+      "candidate_tickers": [
+        "TVA",
+        "AUR",
+        "SAIA",
+        "AEVA",
+        "KDK",
+        "OSS",
+        "TFIN"
+      ],
+      "history": [
+        {
+          "date": "2026-12-14",
+          "event": "AUTO_ENROLLED_DORMANT",
+          "from_status": null,
+          "to_status": "DORMANT",
+          "evidence": "Enrolled blind-discovery signal (CROSS_SECTOR_PROBE: 17 条 SEC 180天公告)"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "AUTO_AWAKENED",
+          "from_status": "DORMANT",
+          "to_status": "ACTIVE",
+          "evidence": "AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($3,576M >= $1,000M); sector_yoy (36.1% >= 25%); sec_cluster_180d (17 >= 3)"
+        }
+      ],
+      "latest_radar_snapshot": {
+        "slug": "autonomous_freight_logistics",
+        "as_of_date": "2026-12-14",
+        "leaders_aggregate_revenue_usd_m": 3576.17,
+        "leaders_median_yoy_growth": 0.3613,
+        "leaders_sampled": 4,
+        "usaspending_12m_award_usd_m": 0.01,
+        "usaspending_yoy_growth": -0.9981,
+        "sec_cluster_filings_180d": 17,
+        "sec_discovered_tickers": [
+          "TVA",
+          "AUR",
+          "SAIA",
+          "AEVA",
+          "KDK",
+          "OSS",
+          "TFIN"
         ],
         "transcript_mentions": 0
       }
@@ -392,7 +473,7 @@
       "name": "商业航天发射与低轨卫星",
       "status": "ACTIVE",
       "created_at": "2026-11-29",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-11-29",
       "thesis_snapshot": {
         "profit_pool_description": "全球宽带通信、遥感与国防天基互联基础设施市场",
@@ -455,20 +536,20 @@
       ],
       "latest_radar_snapshot": {
         "slug": "commercial_space_launch_leo",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 515.32,
         "leaders_median_yoy_growth": 2.2991,
         "leaders_sampled": 4,
-        "usaspending_12m_award_usd_m": 3660.63,
-        "usaspending_yoy_growth": 0.3413,
-        "sec_cluster_filings_180d": 22,
+        "usaspending_12m_award_usd_m": 3768.88,
+        "usaspending_yoy_growth": 0.3865,
+        "sec_cluster_filings_180d": 21,
         "sec_discovered_tickers": [
           "ASTS",
           "FLY",
           "MOBX",
-          "FJET",
           "AMZN",
           "BKSY",
+          "FJET",
           "INSG",
           "KVHI",
           "OPTX"
@@ -481,7 +562,7 @@
       "name": "端侧 AI 芯片与硅光互联",
       "status": "DORMANT",
       "created_at": "2026-11-25",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-11-25",
       "thesis_snapshot": {
         "profit_pool_description": "数据中心高速光互联与边缘算力芯片替换升级市场",
@@ -536,7 +617,8 @@
         "QNT",
         "ESI",
         "SOLS",
-        "VUZI"
+        "VUZI",
+        "PLAB"
       ],
       "history": [
         {
@@ -549,13 +631,13 @@
       ],
       "latest_radar_snapshot": {
         "slug": "edge_ai_silicon_photonics",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 201.36,
         "leaders_median_yoy_growth": 0.6291,
         "leaders_sampled": 3,
         "usaspending_12m_award_usd_m": 0.03,
         "usaspending_yoy_growth": 0.3596,
-        "sec_cluster_filings_180d": 44,
+        "sec_cluster_filings_180d": 45,
         "sec_discovered_tickers": [
           "SEQC",
           "AEHR",
@@ -575,6 +657,7 @@
           "LWLG",
           "ONTO",
           "OPTX",
+          "PLAB",
           "QNT",
           "ESI",
           "NVDA",
@@ -589,7 +672,7 @@
       "name": "电网级储能与微电网调峰",
       "status": "ACTIVE",
       "created_at": "2026-12-06",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-12-06",
       "thesis_snapshot": {
         "profit_pool_description": "风光并网波动与 AI 数据中心用电峰值催生的千亿级电力调峰池",
@@ -632,7 +715,8 @@
         "LSTM",
         "NRGV",
         "AETN",
-        "LAC"
+        "LAC",
+        "MWH"
       ],
       "history": [
         {
@@ -652,20 +736,20 @@
       ],
       "latest_radar_snapshot": {
         "slug": "grid_scale_battery_storage",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 5564.61,
         "leaders_median_yoy_growth": 0.1715,
         "leaders_sampled": 3,
-        "usaspending_12m_award_usd_m": 92.79,
-        "usaspending_yoy_growth": -0.6208,
-        "sec_cluster_filings_180d": 18,
+        "usaspending_12m_award_usd_m": 100.76,
+        "usaspending_yoy_growth": -0.5744,
+        "sec_cluster_filings_180d": 19,
         "sec_discovered_tickers": [
           "CNTM",
           "ARRY",
           "BAM",
-          "OSPR",
-          "IRHO",
+          "MWH",
           "LSTM",
+          "IRHO",
           "NRGV",
           "AETN",
           "LAC"
@@ -678,7 +762,7 @@
       "name": "人形与工业协作机器人",
       "status": "ACTIVE",
       "created_at": "2026-12-06",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-12-06",
       "thesis_snapshot": {
         "profit_pool_description": "全球制造业与仓储物流人工替代的万亿级劳动力成本存量池",
@@ -722,7 +806,8 @@
         "NTWO",
         "NXNT",
         "UUUU",
-        "KULR"
+        "KULR",
+        "CE"
       ],
       "history": [
         {
@@ -742,13 +827,13 @@
       ],
       "latest_radar_snapshot": {
         "slug": "humanoid_industrial_robotics",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 1781.98,
         "leaders_median_yoy_growth": 1.6667,
         "leaders_sampled": 3,
         "usaspending_12m_award_usd_m": 8.53,
         "usaspending_yoy_growth": -0.0415,
-        "sec_cluster_filings_180d": 39,
+        "sec_cluster_filings_180d": 40,
         "sec_discovered_tickers": [
           "AGLT",
           "FFAI",
@@ -756,6 +841,7 @@
           "DIOD",
           "FFR",
           "TSLA",
+          "CE",
           "CRNC",
           "INOD",
           "NTWO",
@@ -772,7 +858,7 @@
       "name": "微型模块化核电 (SMR) 与先进核能",
       "status": "DORMANT",
       "created_at": "2026-11-24",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-10-01",
       "thesis_snapshot": {
         "profit_pool_description": "AI 数据中心与重工业 24/7 零碳基荷电力长期替代空间",
@@ -827,7 +913,8 @@
         "MRCO",
         "NSAI",
         "SEI",
-        "TACO"
+        "TACO",
+        "UUUU"
       ],
       "history": [
         {
@@ -845,13 +932,13 @@
       ],
       "latest_radar_snapshot": {
         "slug": "industrial_smr_nuclear",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 3.93,
         "leaders_median_yoy_growth": -0.9573,
         "leaders_sampled": 2,
-        "usaspending_12m_award_usd_m": 8.07,
-        "usaspending_yoy_growth": null,
-        "sec_cluster_filings_180d": 44,
+        "usaspending_12m_award_usd_m": 7.81,
+        "usaspending_yoy_growth": 33.7976,
+        "sec_cluster_filings_180d": 45,
         "sec_discovered_tickers": [
           "NUCL",
           "GRDX",
@@ -860,19 +947,18 @@
           "AP",
           "BHAI",
           "D",
+          "LEU",
           "MIR",
           "NEE",
           "SMR",
+          "TACO",
           "APTT",
-          "FISN",
           "GFUZ",
-          "LEU",
           "LIS",
           "MESH",
           "MRCO",
           "NSAI",
           "SEI",
-          "TACO",
           "UUUU",
           "XE"
         ],
@@ -884,7 +970,7 @@
       "name": "新一代增强地热基荷能源",
       "status": "ACTIVE",
       "created_at": "2026-12-06",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-12-06",
       "thesis_snapshot": {
         "profit_pool_description": "24/7 零碳基荷电力与超大规模数据中心长期购电协议市场",
@@ -925,7 +1011,8 @@
         "BKR",
         "NBR",
         "SLB",
-        "WHK"
+        "WHK",
+        "BKV"
       ],
       "history": [
         {
@@ -945,16 +1032,17 @@
       ],
       "latest_radar_snapshot": {
         "slug": "next_gen_geothermal_baseload",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 35007.4,
         "leaders_median_yoy_growth": 0.0868,
         "leaders_sampled": 4,
-        "usaspending_12m_award_usd_m": 1.43,
+        "usaspending_12m_award_usd_m": 1.59,
         "usaspending_yoy_growth": null,
-        "sec_cluster_filings_180d": 19,
+        "sec_cluster_filings_180d": 20,
         "sec_discovered_tickers": [
           "FRVO",
           "ORA",
+          "BKV",
           "BOOM",
           "LBRT",
           "BKR",
@@ -970,7 +1058,7 @@
       "name": "器官灌注与精准医疗器械",
       "status": "ACTIVE",
       "created_at": "2026-11-24",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-11-24",
       "thesis_snapshot": {
         "profit_pool_description": "全球实体器官移植长期受限于冷保存时间短与高弃用率的庞大医疗刚需",
@@ -1026,7 +1114,7 @@
       ],
       "latest_radar_snapshot": {
         "slug": "organ_perfusion_medtech",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 727.65,
         "leaders_median_yoy_growth": 0.2848,
         "leaders_sampled": 1,
@@ -1046,7 +1134,7 @@
       "name": "零信任与后量子网络安全",
       "status": "DORMANT",
       "created_at": "2026-11-25",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-11-25",
       "thesis_snapshot": {
         "profit_pool_description": "企业云原生安全与政府关键基础设施防护的刚性订阅预算池",
@@ -1096,7 +1184,10 @@
         "CRWD",
         "DVLT",
         "MOVE",
-        "SAIC"
+        "SAIC",
+        "MYSE",
+        "AUID",
+        "BMNR"
       ],
       "history": [
         {
@@ -1109,24 +1200,27 @@
       ],
       "latest_radar_snapshot": {
         "slug": "post_quantum_cybersecurity",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 380.44,
         "leaders_median_yoy_growth": 3.7653,
         "leaders_sampled": 1,
         "usaspending_12m_award_usd_m": 0.33,
         "usaspending_yoy_growth": null,
-        "sec_cluster_filings_180d": 36,
+        "sec_cluster_filings_180d": 43,
         "sec_discovered_tickers": [
           "SVAQ",
           "CHAR",
+          "QUCY",
           "BHAI",
           "GIW",
           "IONQ",
           "LSCC",
+          "MYSE",
           "QNME",
-          "AXIN",
+          "AUID",
+          "BMNR",
+          "DFDV",
           "QNT",
-          "QUCY",
           "SAIC",
           "WYY",
           "XGPU",
@@ -1142,7 +1236,7 @@
       "name": "Pharmaceutical Preparations (SIC 2834)",
       "status": "DORMANT",
       "created_at": "2026-11-29",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-11-29",
       "thesis_snapshot": {
         "profit_pool_description": "一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群",
@@ -1195,7 +1289,7 @@
       ],
       "latest_radar_snapshot": {
         "slug": "sic_2834",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 3.35,
         "leaders_median_yoy_growth": -0.3734,
         "leaders_sampled": 2,
@@ -1207,11 +1301,159 @@
       }
     },
     {
+      "slug": "sic_7372",
+      "name": "Prepackaged Software (Enterprise SaaS) (SIC 7372)",
+      "status": "DORMANT",
+      "created_at": "2026-12-14",
+      "last_scanned_at": "2026-12-14",
+      "last_state_change_at": "2026-12-14",
+      "thesis_snapshot": {
+        "profit_pool_description": "一级市场资本密集涌入的 SIC 7372（Prepackaged Software (Enterprise SaaS)）细分行业集群",
+        "demand_innovation_hypothesis": "180 天内出现 11 家独立公司集中 IPO，往往映射细分赛道商业化拐点",
+        "winner_take_all_dynamics": "Pending Layer 1/3 human thesis refinement."
+      },
+      "signals": {
+        "sec_keywords": [],
+        "sic_codes": [
+          "7372"
+        ],
+        "naics_codes": [],
+        "usaspending_keywords": [],
+        "bellwether_mentions": []
+      },
+      "awaken_conditions": {
+        "min_leaders_aggregate_revenue_usd_m": 1000,
+        "consecutive_high_growth_quarters": 2,
+        "min_sector_yoy_revenue_growth": 0.25,
+        "usaspending_12m_award_usd_m": 250,
+        "min_sec_cluster_filings_180d": 3
+      },
+      "leader_tickers": [
+        "CYAB",
+        "BKYI",
+        "DPLS",
+        "ZENO",
+        "GLOH"
+      ],
+      "candidate_tickers": [
+        "CYAB",
+        "BKYI",
+        "DPLS",
+        "ZENO",
+        "GLOH",
+        "ANT",
+        "NSCL",
+        "XLAB",
+        "PARA"
+      ],
+      "history": [
+        {
+          "date": "2026-12-14",
+          "event": "AUTO_ENROLLED_DORMANT",
+          "from_status": null,
+          "to_status": "DORMANT",
+          "evidence": "Enrolled blind-discovery signal (SEC_S1_CLUSTER: 11 家公司 180天递交 S-1)"
+        }
+      ],
+      "latest_radar_snapshot": {
+        "slug": "sic_7372",
+        "as_of_date": "2026-12-14",
+        "leaders_aggregate_revenue_usd_m": 6.79,
+        "leaders_median_yoy_growth": -0.2098,
+        "leaders_sampled": 2,
+        "usaspending_12m_award_usd_m": 0.0,
+        "usaspending_yoy_growth": null,
+        "sec_cluster_filings_180d": 0,
+        "sec_discovered_tickers": [],
+        "transcript_mentions": 0
+      }
+    },
+    {
+      "slug": "specialty_fast_casual_consumer",
+      "name": "高坪效连锁餐饮与功能饮品",
+      "status": "ACTIVE",
+      "created_at": "2026-12-14",
+      "last_scanned_at": "2026-12-14",
+      "last_state_change_at": "2026-12-14",
+      "thesis_snapshot": {
+        "profit_pool_description": "北美万亿级高频餐饮与健康功能饮料存量消费池",
+        "demand_innovation_hypothesis": "单店 UE 极优的垂直连锁与健康无糖功能饮品通过跨区域展店实现长坡厚雪复利",
+        "winner_take_all_dynamics": "Pending Layer 1/3 human thesis refinement."
+      },
+      "signals": {
+        "sec_keywords": [
+          "same-restaurant sales",
+          "energy drink distribution"
+        ],
+        "sic_codes": [],
+        "naics_codes": [],
+        "usaspending_keywords": [],
+        "bellwether_mentions": []
+      },
+      "awaken_conditions": {
+        "min_leaders_aggregate_revenue_usd_m": 1000,
+        "consecutive_high_growth_quarters": 2,
+        "min_sector_yoy_revenue_growth": 0.25,
+        "usaspending_12m_award_usd_m": 250,
+        "min_sec_cluster_filings_180d": 3
+      },
+      "leader_tickers": [
+        "FWRG",
+        "CAVA",
+        "DIN",
+        "DRI",
+        "PTLO"
+      ],
+      "candidate_tickers": [
+        "FWRG",
+        "CAVA",
+        "DIN",
+        "DRI",
+        "PTLO",
+        "WEN"
+      ],
+      "history": [
+        {
+          "date": "2026-12-14",
+          "event": "AUTO_ENROLLED_DORMANT",
+          "from_status": null,
+          "to_status": "DORMANT",
+          "evidence": "Enrolled blind-discovery signal (CROSS_SECTOR_PROBE: 18 条 SEC 180天公告)"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "AUTO_AWAKENED",
+          "from_status": "DORMANT",
+          "to_status": "ACTIVE",
+          "evidence": "AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($17,850M >= $1,000M); sec_cluster_180d (18 >= 3)"
+        }
+      ],
+      "latest_radar_snapshot": {
+        "slug": "specialty_fast_casual_consumer",
+        "as_of_date": "2026-12-14",
+        "leaders_aggregate_revenue_usd_m": 17850.47,
+        "leaders_median_yoy_growth": 0.081,
+        "leaders_sampled": 5,
+        "usaspending_12m_award_usd_m": 0.0,
+        "usaspending_yoy_growth": null,
+        "sec_cluster_filings_180d": 18,
+        "sec_discovered_tickers": [
+          "FWRG",
+          "CAVA",
+          "DIN",
+          "DRI",
+          "PTLO",
+          "WEN"
+        ],
+        "transcript_mentions": 0
+      }
+    },
+    {
       "slug": "surgical_robotics_medtech",
       "name": "手术机器人与微创精准医疗",
       "status": "ACTIVE",
       "created_at": "2026-11-25",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-11-25",
       "thesis_snapshot": {
         "profit_pool_description": "高值微创手术器械与高频一次性耗材的刚性医疗利润池",
@@ -1275,7 +1517,7 @@
       ],
       "latest_radar_snapshot": {
         "slug": "surgical_robotics_medtech",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 40328.9,
         "leaders_median_yoy_growth": 0.07,
         "leaders_sampled": 4,
@@ -1291,8 +1533,8 @@
           "PRCT",
           "MOBI",
           "TTMI",
-          "UFPT",
           "NNBR",
+          "UFPT",
           "ISRG",
           "OFIX",
           "PROF"
@@ -1305,7 +1547,7 @@
       "name": "基因编辑与合成生物制造",
       "status": "DORMANT",
       "created_at": "2026-11-29",
-      "last_scanned_at": "2026-12-06",
+      "last_scanned_at": "2026-12-14",
       "last_state_change_at": "2026-11-29",
       "thesis_snapshot": {
         "profit_pool_description": "罕见病根治型疗法与高附加值生物基材料替代池",
@@ -1366,13 +1608,13 @@
       ],
       "latest_radar_snapshot": {
         "slug": "synthetic_biology_gene_editing",
-        "as_of_date": "2026-12-06",
+        "as_of_date": "2026-12-14",
         "leaders_aggregate_revenue_usd_m": 66.11,
         "leaders_median_yoy_growth": -0.4718,
         "leaders_sampled": 4,
         "usaspending_12m_award_usd_m": 8.36,
         "usaspending_yoy_growth": 2.0917,
-        "sec_cluster_filings_180d": 45,
+        "sec_cluster_filings_180d": 44,
         "sec_discovered_tickers": [
           "NTLA",
           "MGX",
@@ -1396,18 +1638,42 @@
   ],
   "discovered_signals": [
     {
+      "slug": "naics_238290",
+      "name": "Other Building Equipment Contractors (NAICS 238290)",
+      "source": "USASPENDING_NAICS",
+      "headline_metric": "+120.1% YoY ($779M TTM)",
+      "rationale": "联邦政府采购门类 NAICS 238290 近 12 个月合同额由 $354M 跃升至 $779M（同比 +120.1%）。",
+      "discovered_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "status": "NEW",
+      "metrics": {
+        "ttm_award_usd_m": 779.01,
+        "prior_ttm_award_usd_m": 353.88,
+        "yoy_growth": 1.2013
+      },
+      "sec_keywords": [],
+      "usaspending_keywords": [],
+      "naics_codes": [
+        "238290"
+      ],
+      "sic_codes": [],
+      "discovered_tickers": [],
+      "profit_pool_description": "美国联邦采购门类 NAICS 238290（Other Building Equipment Contractors）的存量财政与基础设施预算池",
+      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +120.1%，需核查是否源于技术代际切换或政策刚需"
+    },
+    {
       "slug": "naics_325180",
       "name": "Other Basic Inorganic Chemical Manufacturing (NAICS 325180)",
       "source": "USASPENDING_NAICS",
-      "headline_metric": "+817.6% YoY ($3,102M TTM)",
-      "rationale": "联邦政府采购门类 NAICS 325180 近 12 个月合同额由 $338M 跃升至 $3,102M（同比 +817.6%）。",
+      "headline_metric": "+814.2% YoY ($3,101M TTM)",
+      "rationale": "联邦政府采购门类 NAICS 325180 近 12 个月合同额由 $339M 跃升至 $3,101M（同比 +814.2%）。",
       "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
+      "last_seen_at": "2026-12-14",
       "status": "NEW",
       "metrics": {
-        "ttm_award_usd_m": 3102.09,
-        "prior_ttm_award_usd_m": 338.05,
-        "yoy_growth": 8.1764
+        "ttm_award_usd_m": 3101.19,
+        "prior_ttm_award_usd_m": 339.22,
+        "yoy_growth": 8.1422
       },
       "sec_keywords": [],
       "usaspending_keywords": [],
@@ -1417,21 +1683,21 @@
       "sic_codes": [],
       "discovered_tickers": [],
       "profit_pool_description": "美国联邦采购门类 NAICS 325180（Other Basic Inorganic Chemical Manufacturing）的存量财政与基础设施预算池",
-      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +817.6%，需核查是否源于技术代际切换或政策刚需"
+      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +814.2%，需核查是否源于技术代际切换或政策刚需"
     },
     {
       "slug": "naics_331491",
       "name": "Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding (NAICS 331491)",
       "source": "USASPENDING_NAICS",
-      "headline_metric": "+131.4% YoY ($1,098M TTM)",
-      "rationale": "联邦政府采购门类 NAICS 331491 近 12 个月合同额由 $474M 跃升至 $1,098M（同比 +131.4%）。",
+      "headline_metric": "+129.7% YoY ($1,095M TTM)",
+      "rationale": "联邦政府采购门类 NAICS 331491 近 12 个月合同额由 $477M 跃升至 $1,095M（同比 +129.7%）。",
       "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
+      "last_seen_at": "2026-12-14",
       "status": "NEW",
       "metrics": {
-        "ttm_award_usd_m": 1097.73,
-        "prior_ttm_award_usd_m": 474.37,
-        "yoy_growth": 1.3141
+        "ttm_award_usd_m": 1095.26,
+        "prior_ttm_award_usd_m": 476.85,
+        "yoy_growth": 1.2969
       },
       "sec_keywords": [],
       "usaspending_keywords": [],
@@ -1441,45 +1707,21 @@
       "sic_codes": [],
       "discovered_tickers": [],
       "profit_pool_description": "美国联邦采购门类 NAICS 331491（Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding）的存量财政与基础设施预算池",
-      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +131.4%，需核查是否源于技术代际切换或政策刚需"
-    },
-    {
-      "slug": "naics_332410",
-      "name": "Power Boiler and Heat Exchanger Manufacturing (NAICS 332410)",
-      "source": "USASPENDING_NAICS",
-      "headline_metric": "+339.0% YoY ($2,202M TTM)",
-      "rationale": "联邦政府采购门类 NAICS 332410 近 12 个月合同额由 $502M 跃升至 $2,202M（同比 +339.0%）。",
-      "discovered_at": "2026-12-06",
-      "last_seen_at": "2026-12-06",
-      "status": "NEW",
-      "metrics": {
-        "ttm_award_usd_m": 2201.59,
-        "prior_ttm_award_usd_m": 501.53,
-        "yoy_growth": 3.3897
-      },
-      "sec_keywords": [],
-      "usaspending_keywords": [],
-      "naics_codes": [
-        "332410"
-      ],
-      "sic_codes": [],
-      "discovered_tickers": [],
-      "profit_pool_description": "美国联邦采购门类 NAICS 332410（Power Boiler and Heat Exchanger Manufacturing）的存量财政与基础设施预算池",
-      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +339.0%，需核查是否源于技术代际切换或政策刚需"
+      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +129.7%，需核查是否源于技术代际切换或政策刚需"
     },
     {
       "slug": "naics_334210",
       "name": "Telephone Apparatus Manufacturing (NAICS 334210)",
       "source": "USASPENDING_NAICS",
-      "headline_metric": "+141.5% YoY ($1,446M TTM)",
-      "rationale": "联邦政府采购门类 NAICS 334210 近 12 个月合同额由 $599M 跃升至 $1,446M（同比 +141.5%）。",
+      "headline_metric": "+141.1% YoY ($1,447M TTM)",
+      "rationale": "联邦政府采购门类 NAICS 334210 近 12 个月合同额由 $600M 跃升至 $1,447M（同比 +141.1%）。",
       "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
+      "last_seen_at": "2026-12-14",
       "status": "NEW",
       "metrics": {
-        "ttm_award_usd_m": 1445.99,
-        "prior_ttm_award_usd_m": 598.82,
-        "yoy_growth": 1.4147
+        "ttm_award_usd_m": 1447.39,
+        "prior_ttm_award_usd_m": 600.25,
+        "yoy_growth": 1.4113
       },
       "sec_keywords": [],
       "usaspending_keywords": [],
@@ -1489,21 +1731,45 @@
       "sic_codes": [],
       "discovered_tickers": [],
       "profit_pool_description": "美国联邦采购门类 NAICS 334210（Telephone Apparatus Manufacturing）的存量财政与基础设施预算池",
-      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +141.5%，需核查是否源于技术代际切换或政策刚需"
+      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +141.1%，需核查是否源于技术代际切换或政策刚需"
+    },
+    {
+      "slug": "naics_517810",
+      "name": "All Other Telecommunications (NAICS 517810)",
+      "source": "USASPENDING_NAICS",
+      "headline_metric": "+128.4% YoY ($500M TTM)",
+      "rationale": "联邦政府采购门类 NAICS 517810 近 12 个月合同额由 $219M 跃升至 $500M（同比 +128.4%）。",
+      "discovered_at": "2026-12-14",
+      "last_seen_at": "2026-12-14",
+      "status": "NEW",
+      "metrics": {
+        "ttm_award_usd_m": 500.44,
+        "prior_ttm_award_usd_m": 219.12,
+        "yoy_growth": 1.2839
+      },
+      "sec_keywords": [],
+      "usaspending_keywords": [],
+      "naics_codes": [
+        "517810"
+      ],
+      "sic_codes": [],
+      "discovered_tickers": [],
+      "profit_pool_description": "美国联邦采购门类 NAICS 517810（All Other Telecommunications）的存量财政与基础设施预算池",
+      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +128.4%，需核查是否源于技术代际切换或政策刚需"
     },
     {
       "slug": "naics_541711",
       "name": "Research and Development in Biotechnology (NAICS 541711)",
       "source": "USASPENDING_NAICS",
-      "headline_metric": "+161.1% YoY ($1,321M TTM)",
-      "rationale": "联邦政府采购门类 NAICS 541711 近 12 个月合同额由 $506M 跃升至 $1,321M（同比 +161.1%）。",
+      "headline_metric": "+208.2% YoY ($1,409M TTM)",
+      "rationale": "联邦政府采购门类 NAICS 541711 近 12 个月合同额由 $457M 跃升至 $1,409M（同比 +208.2%）。",
       "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
+      "last_seen_at": "2026-12-14",
       "status": "NEW",
       "metrics": {
-        "ttm_award_usd_m": 1321.45,
-        "prior_ttm_award_usd_m": 506.16,
-        "yoy_growth": 1.6107
+        "ttm_award_usd_m": 1408.94,
+        "prior_ttm_award_usd_m": 457.09,
+        "yoy_growth": 2.0824
       },
       "sec_keywords": [],
       "usaspending_keywords": [],
@@ -1513,49 +1779,23 @@
       "sic_codes": [],
       "discovered_tickers": [],
       "profit_pool_description": "美国联邦采购门类 NAICS 541711（Research and Development in Biotechnology）的存量财政与基础设施预算池",
-      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +161.1%，需核查是否源于技术代际切换或政策刚需"
-    },
-    {
-      "slug": "naics_621999",
-      "name": "All Other Miscellaneous Ambulatory Health Care Services (NAICS 621999)",
-      "source": "USASPENDING_NAICS",
-      "headline_metric": "+118.8% YoY ($557M TTM)",
-      "rationale": "联邦政府采购门类 NAICS 621999 近 12 个月合同额由 $255M 跃升至 $557M（同比 +118.8%）。",
-      "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
-      "status": "NEW",
-      "metrics": {
-        "ttm_award_usd_m": 557.15,
-        "prior_ttm_award_usd_m": 254.62,
-        "yoy_growth": 1.1882
-      },
-      "sec_keywords": [],
-      "usaspending_keywords": [],
-      "naics_codes": [
-        "621999"
-      ],
-      "sic_codes": [],
-      "discovered_tickers": [],
-      "profit_pool_description": "美国联邦采购门类 NAICS 621999（All Other Miscellaneous Ambulatory Health Care Services）的存量财政与基础设施预算池",
-      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +118.8%，需核查是否源于技术代际切换或政策刚需"
+      "demand_innovation_hypothesis": "近 12 个月联邦订单同比放量 +208.2%，需核查是否源于技术代际切换或政策刚需"
     },
     {
       "slug": "sic_2836",
       "name": "Biological Products (Biotech) (SIC 2836)",
       "source": "SEC_S1_CLUSTER",
-      "headline_metric": "5 家公司 180天递交 S-1",
-      "rationale": "近 180 天共有 5 家独立企业在 SIC 2836 下密集递交 S-1 IPO 招股书（含 Alopexx, Inc.  (CIK 0001880995)、Inmune Bio Inc.  (INMB)  (CIK 0001711754)、EXOZYMES INC.  (EXOZ)  (CIK 0002010788)）。",
+      "headline_metric": "3 家公司 180天递交 S-1",
+      "rationale": "近 180 天共有 3 家独立企业在 SIC 2836 下密集递交 S-1 IPO 招股书（含 Alopexx, Inc.  (CIK 0001880995)、Inmune Bio Inc.  (INMB)  (CIK 0001711754)、EXOZYMES INC.  (EXOZ)  (CIK 0002010788)）。",
       "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
+      "last_seen_at": "2026-12-14",
       "status": "NEW",
       "metrics": {
-        "unique_s1_filers_180d": 5,
+        "unique_s1_filers_180d": 3,
         "sample_filers": [
           "Alopexx, Inc.  (CIK 0001880995)",
           "Inmune Bio Inc.  (INMB)  (CIK 0001711754)",
-          "EXOZYMES INC.  (EXOZ)  (CIK 0002010788)",
-          "Bambusa Therapeutics, Inc.  (CIK 0002044950)",
-          "Greenland Mines Ltd  (GRML, GRMLW)  (CIK 0001907223)"
+          "EXOZYMES INC.  (EXOZ)  (CIK 0002010788)"
         ]
       },
       "sec_keywords": [],
@@ -1566,12 +1806,10 @@
       ],
       "discovered_tickers": [
         "INMB",
-        "EXOZ",
-        "BBTX",
-        "GRML"
+        "EXOZ"
       ],
       "profit_pool_description": "一级市场资本密集涌入的 SIC 2836（Biological Products (Biotech)）细分行业集群",
-      "demand_innovation_hypothesis": "180 天内出现 5 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
+      "demand_innovation_hypothesis": "180 天内出现 3 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
     },
     {
       "slug": "sic_3674",
@@ -1580,7 +1818,7 @@
       "headline_metric": "3 家公司 180天递交 S-1",
       "rationale": "近 180 天共有 3 家独立企业在 SIC 3674 下密集递交 S-1 IPO 招股书（含 Palomino Laboratories Inc.  (PALX)  (CIK 0001938569)、Guerrilla RF, Inc.  (GUER)  (CIK 0001832487)、MOBIX LABS, INC  (MOBX, MOBXW)  (CIK 0001855467)）。",
       "discovered_at": "2026-12-06",
-      "last_seen_at": "2026-12-06",
+      "last_seen_at": "2026-12-14",
       "status": "NEW",
       "metrics": {
         "unique_s1_filers_180d": 3,
@@ -1608,14 +1846,16 @@
       "slug": "sic_7371",
       "name": "Custom Computer Programming Services (SIC 7371)",
       "source": "SEC_S1_CLUSTER",
-      "headline_metric": "3 家公司 180天递交 S-1",
-      "rationale": "近 180 天共有 3 家独立企业在 SIC 7371 下密集递交 S-1 IPO 招股书（含 ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK 0001985554)、Tattvance Corp  (CIK 0002153476)、Cycurion, Inc.  (CYCU, CYCUW)  (CIK 0001868419)）。",
+      "headline_metric": "5 家公司 180天递交 S-1",
+      "rationale": "近 180 天共有 5 家独立企业在 SIC 7371 下密集递交 S-1 IPO 招股书（含 Ja-Lika Corp  (CIK 0002158764)、Change Agents Corporation.  (CHGA)  (CIK 0001630212)、ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK 0001985554)）。",
       "discovered_at": "2026-12-06",
-      "last_seen_at": "2026-12-06",
+      "last_seen_at": "2026-12-14",
       "status": "NEW",
       "metrics": {
-        "unique_s1_filers_180d": 3,
+        "unique_s1_filers_180d": 5,
         "sample_filers": [
+          "Ja-Lika Corp  (CIK 0002158764)",
+          "Change Agents Corporation.  (CHGA)  (CIK 0001630212)",
           "ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK 0001985554)",
           "Tattvance Corp  (CIK 0002153476)",
           "Cycurion, Inc.  (CYCU, CYCUW)  (CIK 0001868419)"
@@ -1628,29 +1868,30 @@
         "7371"
       ],
       "discovered_tickers": [
+        "CHGA",
         "ADVI",
         "CYCU"
       ],
       "profit_pool_description": "一级市场资本密集涌入的 SIC 7371（Custom Computer Programming Services）细分行业集群",
-      "demand_innovation_hypothesis": "180 天内出现 3 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
+      "demand_innovation_hypothesis": "180 天内出现 5 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
     },
     {
       "slug": "sic_7372",
       "name": "Prepackaged Software (Enterprise SaaS) (SIC 7372)",
       "source": "SEC_S1_CLUSTER",
-      "headline_metric": "8 家公司 180天递交 S-1",
-      "rationale": "近 180 天共有 8 家独立企业在 SIC 7372 下密集递交 S-1 IPO 招股书（含 BIO KEY INTERNATIONAL INC  (BKYI)  (CIK 0001019034)、DarkPulse, Inc.  (DPLS)  (CIK 0000866439)、Zeno42 Inc.  (CIK 0002136881)）。",
+      "headline_metric": "11 家公司 180天递交 S-1",
+      "rationale": "近 180 天共有 11 家独立企业在 SIC 7372 下密集递交 S-1 IPO 招股书（含 Holvek Technologies Corp  (CIK 0002161470)、CYABRA, INC.  (CYAB)  (CIK 0002032341)、Cashlin  (CIK 0002155673)）。",
       "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
-      "status": "NEW",
+      "last_seen_at": "2026-12-14",
+      "status": "PROMOTED",
       "metrics": {
-        "unique_s1_filers_180d": 8,
+        "unique_s1_filers_180d": 11,
         "sample_filers": [
+          "Holvek Technologies Corp  (CIK 0002161470)",
+          "CYABRA, INC.  (CYAB)  (CIK 0002032341)",
+          "Cashlin  (CIK 0002155673)",
           "BIO KEY INTERNATIONAL INC  (BKYI)  (CIK 0001019034)",
-          "DarkPulse, Inc.  (DPLS)  (CIK 0000866439)",
-          "Zeno42 Inc.  (CIK 0002136881)",
-          "Glow Holdings, Inc.  (GLOH)  (CIK 0001114859)",
-          "Anthropic, PBC  (ANT)  (CIK 0002130357)"
+          "DarkPulse, Inc.  (DPLS)  (CIK 0000866439)"
         ]
       },
       "sec_keywords": [],
@@ -1660,6 +1901,7 @@
         "7372"
       ],
       "discovered_tickers": [
+        "CYAB",
         "BKYI",
         "DPLS",
         "ZENO",
@@ -1670,19 +1912,21 @@
         "PARA"
       ],
       "profit_pool_description": "一级市场资本密集涌入的 SIC 7372（Prepackaged Software (Enterprise SaaS)）细分行业集群",
-      "demand_innovation_hypothesis": "180 天内出现 8 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
+      "demand_innovation_hypothesis": "180 天内出现 11 家独立公司集中 IPO，往往映射细分赛道商业化拐点",
+      "auto_enrolled": true,
+      "promoted_at": "2026-12-14"
     },
     {
       "slug": "autonomous_freight_logistics",
       "name": "无人货运与自动驾驶物流",
       "source": "CROSS_SECTOR_PROBE",
-      "headline_metric": "18 条 SEC 180天公告",
-      "rationale": "跨行业探测关键词（autonomous trucking, autonomous freight）在近 180 天命中 18 条 SEC 8-K/S-1 公告，识别出 7 只美股关联标的。",
+      "headline_metric": "17 条 SEC 180天公告",
+      "rationale": "跨行业探测关键词（autonomous trucking, autonomous freight）在近 180 天命中 17 条 SEC 8-K/S-1 公告，识别出 7 只美股关联标的。",
       "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
-      "status": "NEW",
+      "last_seen_at": "2026-12-14",
+      "status": "PROMOTED",
       "metrics": {
-        "sec_filings_180d": 18
+        "sec_filings_180d": 17
       },
       "sec_keywords": [
         "autonomous trucking",
@@ -1703,7 +1947,191 @@
         "TFIN"
       ],
       "profit_pool_description": "北美干线卡车运输与矿区港口封闭场景的高人力成本池",
-      "demand_innovation_hypothesis": "L4 干线无人卡车进入商业化无安全员试运营，单公里成本具结构性优势"
+      "demand_innovation_hypothesis": "L4 干线无人卡车进入商业化无安全员试运营，单公里成本具结构性优势",
+      "auto_enrolled": true,
+      "promoted_at": "2026-12-14"
+    },
+    {
+      "slug": "specialty_fast_casual_consumer",
+      "name": "高坪效连锁餐饮与功能饮品",
+      "source": "CROSS_SECTOR_PROBE",
+      "headline_metric": "18 条 SEC 180天公告",
+      "rationale": "跨行业探测关键词（same-restaurant sales, energy drink distribution）在近 180 天命中 18 条 SEC 8-K/S-1 公告，识别出 6 只美股关联标的。",
+      "discovered_at": "2026-11-29",
+      "last_seen_at": "2026-12-14",
+      "status": "PROMOTED",
+      "metrics": {
+        "sec_filings_180d": 18
+      },
+      "sec_keywords": [
+        "same-restaurant sales",
+        "energy drink distribution"
+      ],
+      "usaspending_keywords": [],
+      "naics_codes": [],
+      "sic_codes": [],
+      "discovered_tickers": [
+        "FWRG",
+        "CAVA",
+        "DIN",
+        "DRI",
+        "PTLO",
+        "WEN"
+      ],
+      "profit_pool_description": "北美万亿级高频餐饮与健康功能饮料存量消费池",
+      "demand_innovation_hypothesis": "单店 UE 极优的垂直连锁与健康无糖功能饮品通过跨区域展店实现长坡厚雪复利",
+      "auto_enrolled": true,
+      "promoted_at": "2026-12-14"
+    },
+    {
+      "slug": "sic_2834",
+      "name": "Pharmaceutical Preparations (SIC 2834)",
+      "source": "SEC_S1_CLUSTER",
+      "headline_metric": "13 家公司 180天递交 S-1",
+      "rationale": "近 180 天共有 13 家独立企业在 SIC 2834 下密集递交 S-1 IPO 招股书（含 Starton Holdings, Inc.  (CIK 0002049977)、ABVC BIOPHARMA, INC.  (ABVC, ECOC)  (CIK 0001173313)、Tempest Therapeutics, Inc.  (TPST)  (CIK 0001544227)）。",
+      "discovered_at": "2026-11-25",
+      "last_seen_at": "2026-12-14",
+      "status": "PROMOTED",
+      "metrics": {
+        "unique_s1_filers_180d": 13,
+        "sample_filers": [
+          "Starton Holdings, Inc.  (CIK 0002049977)",
+          "ABVC BIOPHARMA, INC.  (ABVC, ECOC)  (CIK 0001173313)",
+          "Tempest Therapeutics, Inc.  (TPST)  (CIK 0001544227)",
+          "Kalohexis, Inc.  (CIK 0002135148)",
+          "GeoVax Labs, Inc.  (GOVX)  (CIK 0000832489)"
+        ]
+      },
+      "sec_keywords": [],
+      "usaspending_keywords": [],
+      "naics_codes": [],
+      "sic_codes": [
+        "2834"
+      ],
+      "discovered_tickers": [
+        "ABVC",
+        "TPST",
+        "GOVX",
+        "RNA",
+        "BIVI",
+        "RGBP",
+        "APVO",
+        "BRBM",
+        "SBFM",
+        "RZRA"
+      ],
+      "profit_pool_description": "一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群",
+      "demand_innovation_hypothesis": "180 天内出现 13 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
+    },
+    {
+      "slug": "sic_3841",
+      "name": "Surgical & Medical Instruments (SIC 3841)",
+      "source": "SEC_S1_CLUSTER",
+      "headline_metric": "4 家公司 180天递交 S-1",
+      "rationale": "近 180 天共有 4 家独立企业在 SIC 3841 下密集递交 S-1 IPO 招股书（含 Encore Medical, Inc.  (EMI)  (CIK 0001838003)、BIOTRICITY INC.  (BTCY)  (CIK 0001630113)、Medline Inc.  (MDLN)  (CIK 0002046386)）。",
+      "discovered_at": "2026-11-25",
+      "last_seen_at": "2026-12-14",
+      "status": "PROMOTED",
+      "metrics": {
+        "unique_s1_filers_180d": 4,
+        "sample_filers": [
+          "Encore Medical, Inc.  (EMI)  (CIK 0001838003)",
+          "BIOTRICITY INC.  (BTCY)  (CIK 0001630113)",
+          "Medline Inc.  (MDLN)  (CIK 0002046386)",
+          "INTERPACE BIOSCIENCES, INC.  (IDXG)  (CIK 0001054102)"
+        ]
+      },
+      "sec_keywords": [],
+      "usaspending_keywords": [],
+      "naics_codes": [],
+      "sic_codes": [
+        "3841"
+      ],
+      "discovered_tickers": [
+        "BTCY",
+        "MDLN",
+        "IDXG"
+      ],
+      "profit_pool_description": "一级市场资本密集涌入的 SIC 3841（Surgical & Medical Instruments）细分行业集群",
+      "demand_innovation_hypothesis": "180 天内出现 4 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
+    },
+    {
+      "slug": "commercial_space_launch_leo",
+      "name": "商业航天发射与低轨卫星",
+      "source": "CROSS_SECTOR_PROBE",
+      "headline_metric": "24 条 SEC 180天公告",
+      "rationale": "跨行业探测关键词（orbital launch, low earth orbit satellite）在近 180 天命中 24 条 SEC 8-K/S-1 公告，识别出 9 只美股关联标的。",
+      "discovered_at": "2026-11-25",
+      "last_seen_at": "2026-11-29",
+      "status": "PROMOTED",
+      "metrics": {
+        "sec_filings_180d": 24
+      },
+      "sec_keywords": [
+        "orbital launch",
+        "low earth orbit satellite"
+      ],
+      "usaspending_keywords": [
+        "space launch",
+        "satellite constellation"
+      ],
+      "naics_codes": [],
+      "sic_codes": [],
+      "discovered_tickers": [
+        "ASTS",
+        "FLY",
+        "SPCX",
+        "MOBX",
+        "FJET",
+        "BKSY",
+        "INSG",
+        "KVHI",
+        "OPTX"
+      ],
+      "profit_pool_description": "全球宽带通信、遥感与国防天基互联基础设施市场",
+      "demand_innovation_hypothesis": "可回收火箭将单位载荷成本压低一个数量级，解锁直连手机与国防低轨星座",
+      "auto_enrolled": true,
+      "promoted_at": "2026-11-29"
+    },
+    {
+      "slug": "edge_ai_silicon_photonics",
+      "name": "端侧 AI 芯片与硅光互联",
+      "source": "CROSS_SECTOR_PROBE",
+      "headline_metric": "46 条 SEC 180天公告",
+      "rationale": "跨行业探测关键词（silicon photonics, co-packaged optics）在近 180 天命中 46 条 SEC 8-K/S-1 公告，识别出 22 只美股关联标的。",
+      "discovered_at": "2026-11-25",
+      "last_seen_at": "2026-11-25",
+      "status": "PROMOTED",
+      "metrics": {
+        "sec_filings_180d": 46
+      },
+      "sec_keywords": [
+        "silicon photonics",
+        "co-packaged optics"
+      ],
+      "usaspending_keywords": [
+        "semiconductor packaging"
+      ],
+      "naics_codes": [],
+      "sic_codes": [],
+      "discovered_tickers": [
+        "SEQC",
+        "AEVA",
+        "AEHR",
+        "AIFA",
+        "AXTI",
+        "LITE",
+        "MRVL",
+        "QCLS",
+        "QUBT",
+        "VECO",
+        "COHR",
+        "CRDO"
+      ],
+      "profit_pool_description": "数据中心高速光互联与边缘算力芯片替换升级市场",
+      "demand_innovation_hypothesis": "铜缆互联触及 1.6T/3.2T 物理极限，CPO 硅光与低功耗端侧 NPU 成为刚需",
+      "auto_enrolled": true,
+      "promoted_at": "2026-11-25"
     },
     {
       "slug": "grid_scale_battery_storage",
@@ -1817,187 +2245,6 @@
       "demand_innovation_hypothesis": "水平钻井压裂技术跨界应用于深层地热，解锁可复制的全天候清洁基荷",
       "auto_enrolled": true,
       "promoted_at": "2026-12-06"
-    },
-    {
-      "slug": "specialty_fast_casual_consumer",
-      "name": "高坪效连锁餐饮与功能饮品",
-      "source": "CROSS_SECTOR_PROBE",
-      "headline_metric": "18 条 SEC 180天公告",
-      "rationale": "跨行业探测关键词（same-restaurant sales, energy drink distribution）在近 180 天命中 18 条 SEC 8-K/S-1 公告，识别出 6 只美股关联标的。",
-      "discovered_at": "2026-11-29",
-      "last_seen_at": "2026-12-06",
-      "status": "NEW",
-      "metrics": {
-        "sec_filings_180d": 18
-      },
-      "sec_keywords": [
-        "same-restaurant sales",
-        "energy drink distribution"
-      ],
-      "usaspending_keywords": [],
-      "naics_codes": [],
-      "sic_codes": [],
-      "discovered_tickers": [
-        "FWRG",
-        "CAVA",
-        "DIN",
-        "DRI",
-        "PTLO",
-        "WEN"
-      ],
-      "profit_pool_description": "北美万亿级高频餐饮与健康功能饮料存量消费池",
-      "demand_innovation_hypothesis": "单店 UE 极优的垂直连锁与健康无糖功能饮品通过跨区域展店实现长坡厚雪复利"
-    },
-    {
-      "slug": "sic_2834",
-      "name": "Pharmaceutical Preparations (SIC 2834)",
-      "source": "SEC_S1_CLUSTER",
-      "headline_metric": "16 家公司 180天递交 S-1",
-      "rationale": "近 180 天共有 16 家独立企业在 SIC 2834 下密集递交 S-1 IPO 招股书（含 GeoVax Labs, Inc.  (GOVX)  (CIK 0000832489)、Atrium Therapeutics, Inc.  (RNA)  (CIK 0002093101)、Kalohexis, Inc.  (CIK 0002135148)）。",
-      "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
-      "status": "PROMOTED",
-      "metrics": {
-        "unique_s1_filers_180d": 16,
-        "sample_filers": [
-          "GeoVax Labs, Inc.  (GOVX)  (CIK 0000832489)",
-          "Atrium Therapeutics, Inc.  (RNA)  (CIK 0002093101)",
-          "Kalohexis, Inc.  (CIK 0002135148)",
-          "BIOVIE INC.  (BIVI, BIVIW)  (CIK 0001580149)",
-          "Regen BioPharma Inc  (RGBP, RGBPP)  (CIK 0001589150)"
-        ]
-      },
-      "sec_keywords": [],
-      "usaspending_keywords": [],
-      "naics_codes": [],
-      "sic_codes": [
-        "2834"
-      ],
-      "discovered_tickers": [
-        "GOVX",
-        "RNA",
-        "BIVI",
-        "RGBP",
-        "APVO",
-        "BRBM",
-        "SBFM",
-        "RZRA",
-        "NUOX",
-        "IMNN"
-      ],
-      "profit_pool_description": "一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群",
-      "demand_innovation_hypothesis": "180 天内出现 16 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
-    },
-    {
-      "slug": "sic_3841",
-      "name": "Surgical & Medical Instruments (SIC 3841)",
-      "source": "SEC_S1_CLUSTER",
-      "headline_metric": "4 家公司 180天递交 S-1",
-      "rationale": "近 180 天共有 4 家独立企业在 SIC 3841 下密集递交 S-1 IPO 招股书（含 Encore Medical, Inc.  (EMI)  (CIK 0001838003)、BIOTRICITY INC.  (BTCY)  (CIK 0001630113)、Medline Inc.  (MDLN)  (CIK 0002046386)）。",
-      "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-12-06",
-      "status": "PROMOTED",
-      "metrics": {
-        "unique_s1_filers_180d": 4,
-        "sample_filers": [
-          "Encore Medical, Inc.  (EMI)  (CIK 0001838003)",
-          "BIOTRICITY INC.  (BTCY)  (CIK 0001630113)",
-          "Medline Inc.  (MDLN)  (CIK 0002046386)",
-          "INTERPACE BIOSCIENCES, INC.  (IDXG)  (CIK 0001054102)"
-        ]
-      },
-      "sec_keywords": [],
-      "usaspending_keywords": [],
-      "naics_codes": [],
-      "sic_codes": [
-        "3841"
-      ],
-      "discovered_tickers": [
-        "EMI",
-        "BTCY",
-        "MDLN",
-        "IDXG"
-      ],
-      "profit_pool_description": "一级市场资本密集涌入的 SIC 3841（Surgical & Medical Instruments）细分行业集群",
-      "demand_innovation_hypothesis": "180 天内出现 4 家独立公司集中 IPO，往往映射细分赛道商业化拐点"
-    },
-    {
-      "slug": "commercial_space_launch_leo",
-      "name": "商业航天发射与低轨卫星",
-      "source": "CROSS_SECTOR_PROBE",
-      "headline_metric": "24 条 SEC 180天公告",
-      "rationale": "跨行业探测关键词（orbital launch, low earth orbit satellite）在近 180 天命中 24 条 SEC 8-K/S-1 公告，识别出 9 只美股关联标的。",
-      "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-11-29",
-      "status": "PROMOTED",
-      "metrics": {
-        "sec_filings_180d": 24
-      },
-      "sec_keywords": [
-        "orbital launch",
-        "low earth orbit satellite"
-      ],
-      "usaspending_keywords": [
-        "space launch",
-        "satellite constellation"
-      ],
-      "naics_codes": [],
-      "sic_codes": [],
-      "discovered_tickers": [
-        "ASTS",
-        "FLY",
-        "SPCX",
-        "MOBX",
-        "FJET",
-        "BKSY",
-        "INSG",
-        "KVHI",
-        "OPTX"
-      ],
-      "profit_pool_description": "全球宽带通信、遥感与国防天基互联基础设施市场",
-      "demand_innovation_hypothesis": "可回收火箭将单位载荷成本压低一个数量级，解锁直连手机与国防低轨星座",
-      "auto_enrolled": true,
-      "promoted_at": "2026-11-29"
-    },
-    {
-      "slug": "edge_ai_silicon_photonics",
-      "name": "端侧 AI 芯片与硅光互联",
-      "source": "CROSS_SECTOR_PROBE",
-      "headline_metric": "46 条 SEC 180天公告",
-      "rationale": "跨行业探测关键词（silicon photonics, co-packaged optics）在近 180 天命中 46 条 SEC 8-K/S-1 公告，识别出 22 只美股关联标的。",
-      "discovered_at": "2026-11-25",
-      "last_seen_at": "2026-11-25",
-      "status": "PROMOTED",
-      "metrics": {
-        "sec_filings_180d": 46
-      },
-      "sec_keywords": [
-        "silicon photonics",
-        "co-packaged optics"
-      ],
-      "usaspending_keywords": [
-        "semiconductor packaging"
-      ],
-      "naics_codes": [],
-      "sic_codes": [],
-      "discovered_tickers": [
-        "SEQC",
-        "AEVA",
-        "AEHR",
-        "AIFA",
-        "AXTI",
-        "LITE",
-        "MRVL",
-        "QCLS",
-        "QUBT",
-        "VECO",
-        "COHR",
-        "CRDO"
-      ],
-      "profit_pool_description": "数据中心高速光互联与边缘算力芯片替换升级市场",
-      "demand_innovation_hypothesis": "铜缆互联触及 1.6T/3.2T 物理极限，CPO 硅光与低功耗端侧 NPU 成为刚需",
-      "auto_enrolled": true,
-      "promoted_at": "2026-11-25"
     },
     {
       "slug": "post_quantum_cybersecurity",
@@ -2119,9 +2366,9 @@
     }
   ],
   "discovered_signals_meta": {
-    "last_scanned_at": "2026-12-06",
+    "last_scanned_at": "2026-12-14",
     "total_signals": 22,
-    "new_signals_count": 12
+    "new_signals_count": 9
   },
   "research": [
     {
@@ -5802,6 +6049,565 @@
         "filing_accession": "0001213900-26-108511"
       },
       "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "ADVI",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "ai_grid_liquid_cooling",
+      "failed_rules": [
+        "common_floor.min_ttm_revenue (< $20M, actual $0.03M)",
+        "common_floor.min_cash_runway_months (< 24m, actual 0.0m)",
+        "common_floor.max_annual_share_dilution (> 6.0%, actual 139.8%)",
+        "tracks.failed_both (rev_yoy=-42.4%, gm=100.0%, ocf_margin=-1366.7%)"
+      ],
+      "price_at_rejection_usd": 1.5199,
+      "market_cap_at_rejection_usd_m": null,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "ADVI",
+        "as_of_date": "2026-12-14",
+        "cik": "0001985554",
+        "company_name": "ALPHA DIGITAL VOLTZ INC.",
+        "price_usd": 1.5199,
+        "market_cap_usd_m": null,
+        "ev_to_sales": null,
+        "ttm_revenue_usd_m": 0.03,
+        "revenue_yoy_growth": -0.4244,
+        "gross_margin": 1.0,
+        "gross_margin_yoy_change": 0.2739,
+        "ocf_usd_m": -0.41,
+        "fcf_usd_m": -0.41,
+        "cash_and_st_inv_usd_m": 0.0,
+        "cash_runway_months": 0.0,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": null,
+        "annual_share_dilution": 1.3979,
+        "filing_accession": "0001683168-26-007862"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "AERG",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "autonomous_defense_systems",
+      "failed_rules": [
+        "common_floor.min_ttm_revenue (< $20M, actual $0.24M)",
+        "common_floor.min_cash_runway_months (< 24m, actual 1.7m)",
+        "tracks.failed_both (rev_yoy=-79.1%, gm=65.5%, ocf_margin=-4458.3%)"
+      ],
+      "price_at_rejection_usd": 0.762,
+      "market_cap_at_rejection_usd_m": 171.02,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "AERG",
+        "as_of_date": "2026-12-14",
+        "cik": "0000879911",
+        "company_name": "Applied Energetics, Inc.",
+        "price_usd": 0.762,
+        "market_cap_usd_m": 171.02,
+        "ev_to_sales": 709.83,
+        "ttm_revenue_usd_m": 0.24,
+        "revenue_yoy_growth": -0.7913,
+        "gross_margin": 0.6551,
+        "gross_margin_yoy_change": 0.0693,
+        "ocf_usd_m": -10.7,
+        "fcf_usd_m": -10.86,
+        "cash_and_st_inv_usd_m": 1.53,
+        "cash_runway_months": 1.7,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 0.0343,
+        "filing_accession": "0001213900-26-119554"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "AEVA",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "autonomous_freight_logistics",
+      "failed_rules": [
+        "common_floor.min_cash_runway_months (< 24m, actual 15.6m)",
+        "common_floor.max_annual_share_dilution (> 6.0%, actual 20.3%)",
+        "tracks.failed_both (rev_yoy=62.9%, gm=31.1%, ocf_margin=-443.7%)"
+      ],
+      "price_at_rejection_usd": 9.52,
+      "market_cap_at_rejection_usd_m": 665.41,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "AEVA",
+        "as_of_date": "2026-12-14",
+        "cik": "0001789029",
+        "company_name": "Aeva Technologies, Inc.",
+        "price_usd": 9.52,
+        "market_cap_usd_m": 665.41,
+        "ev_to_sales": 25.1,
+        "ttm_revenue_usd_m": 24.69,
+        "revenue_yoy_growth": 0.6291,
+        "gross_margin": 0.3115,
+        "gross_margin_yoy_change": 0.4969,
+        "ocf_usd_m": -109.54,
+        "fcf_usd_m": -113.7,
+        "cash_and_st_inv_usd_m": 147.5,
+        "cash_runway_months": 15.6,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 0.2032,
+        "filing_accession": "0001193125-26-451930"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "AUR",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "autonomous_freight_logistics",
+      "failed_rules": [
+        "common_floor.min_ttm_revenue (< $20M, actual $7.0M)",
+        "common_floor.min_gross_margin (< 20%, actual -285.7%)",
+        "common_floor.min_cash_runway_months (< 24m, actual 2.1m)",
+        "tracks.failed_both (rev_yoy=250.0%, gm=-285.7%, ocf_margin=-10000.0%)"
+      ],
+      "price_at_rejection_usd": 3.42,
+      "market_cap_at_rejection_usd_m": 6909.93,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "AUR",
+        "as_of_date": "2026-12-14",
+        "cik": "0001828108",
+        "company_name": "Aurora Innovation, Inc.",
+        "price_usd": 3.42,
+        "market_cap_usd_m": 6909.93,
+        "ev_to_sales": 850.85,
+        "ttm_revenue_usd_m": 7.0,
+        "revenue_yoy_growth": 2.5,
+        "gross_margin": -2.8571,
+        "gross_margin_yoy_change": 1.6429,
+        "ocf_usd_m": -700.0,
+        "fcf_usd_m": -800.0,
+        "cash_and_st_inv_usd_m": 141.0,
+        "cash_runway_months": 2.1,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 0.0598,
+        "filing_accession": "0001828108-26-000094"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "BKV",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "next_gen_geothermal_baseload",
+      "failed_rules": [
+        "missing_gross_margin",
+        "common_floor.max_annual_share_dilution (> 6.0%, actual 28.7%)",
+        "tracks.failed_both (rev_yoy=16.0%, gm=N/A, ocf_margin=29.3%)"
+      ],
+      "price_at_rejection_usd": 11.39,
+      "market_cap_at_rejection_usd_m": 1207.47,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "BKV",
+        "as_of_date": "2026-12-14",
+        "cik": "0001838406",
+        "company_name": "BKV Corporation",
+        "price_usd": 11.39,
+        "market_cap_usd_m": 1207.47,
+        "ev_to_sales": 2.0,
+        "ttm_revenue_usd_m": 1404.58,
+        "revenue_yoy_growth": 0.1597,
+        "gross_margin": null,
+        "gross_margin_yoy_change": null,
+        "ocf_usd_m": 411.78,
+        "fcf_usd_m": 41.41,
+        "cash_and_st_inv_usd_m": 619.56,
+        "cash_runway_months": null,
+        "short_term_debt_to_cash": 0.0152,
+        "goodwill_to_total_assets": 0.0036,
+        "annual_share_dilution": 0.287,
+        "filing_accession": "0001628280-26-070977"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "CE",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "humanoid_industrial_robotics",
+      "failed_rules": [
+        "common_floor.max_short_term_debt_to_cash (> 0.80x, actual 1.04x)",
+        "tracks.failed_both (rev_yoy=1.6%, gm=20.8%, ocf_margin=10.9%)"
+      ],
+      "price_at_rejection_usd": 41.63,
+      "market_cap_at_rejection_usd_m": 4569.01,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "CE",
+        "as_of_date": "2026-12-14",
+        "cik": "0001306830",
+        "company_name": "Celanese Corporation",
+        "price_usd": 41.63,
+        "market_cap_usd_m": 4569.01,
+        "ev_to_sales": 1.58,
+        "ttm_revenue_usd_m": 9849.0,
+        "revenue_yoy_growth": 0.0156,
+        "gross_margin": 0.2079,
+        "gross_margin_yoy_change": -0.004,
+        "ocf_usd_m": 1075.0,
+        "fcf_usd_m": 794.0,
+        "cash_and_st_inv_usd_m": 1362.0,
+        "cash_runway_months": null,
+        "short_term_debt_to_cash": 1.0382,
+        "goodwill_to_total_assets": 0.1982,
+        "annual_share_dilution": 0.0023,
+        "filing_accession": "0001306830-26-000133"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "DIN",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "specialty_fast_casual_consumer",
+      "failed_rules": [
+        "tracks.failed_both (rev_yoy=7.6%, gm=38.1%, ocf_margin=4.7%)"
+      ],
+      "price_at_rejection_usd": 36.76,
+      "market_cap_at_rejection_usd_m": 451.97,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "DIN",
+        "as_of_date": "2026-12-14",
+        "cik": "0000049754",
+        "company_name": "Dine Brands Global, Inc.",
+        "price_usd": 36.76,
+        "market_cap_usd_m": 451.97,
+        "ev_to_sales": 2.19,
+        "ttm_revenue_usd_m": 932.6,
+        "revenue_yoy_growth": 0.0763,
+        "gross_margin": 0.3811,
+        "gross_margin_yoy_change": -0.0256,
+        "ocf_usd_m": 43.5,
+        "fcf_usd_m": -1.8,
+        "cash_and_st_inv_usd_m": 91.1,
+        "cash_runway_months": 607.3,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.1423,
+        "annual_share_dilution": -0.1736,
+        "filing_accession": "0001628280-26-069796"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "DRI",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "specialty_fast_casual_consumer",
+      "failed_rules": [
+        "common_floor.max_short_term_debt_to_cash (> 0.80x, actual 4.44x)",
+        "tracks.failed_both (rev_yoy=8.1%, gm=20.3%, ocf_margin=N/A)"
+      ],
+      "price_at_rejection_usd": 231.92,
+      "market_cap_at_rejection_usd_m": 26240.18,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "DRI",
+        "as_of_date": "2026-12-14",
+        "cik": "0000940944",
+        "company_name": "Darden Restaurants, Inc.",
+        "price_usd": 231.92,
+        "market_cap_usd_m": 26240.18,
+        "ev_to_sales": 2.59,
+        "ttm_revenue_usd_m": 13366.5,
+        "revenue_yoy_growth": 0.081,
+        "gross_margin": 0.2028,
+        "gross_margin_yoy_change": -0.0014,
+        "ocf_usd_m": null,
+        "fcf_usd_m": null,
+        "cash_and_st_inv_usd_m": 220.5,
+        "cash_runway_months": null,
+        "short_term_debt_to_cash": 4.4431,
+        "goodwill_to_total_assets": 0.1254,
+        "annual_share_dilution": -0.0266,
+        "filing_accession": "0000940944-26-000042"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "FWRG",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "specialty_fast_casual_consumer",
+      "failed_rules": [
+        "missing_gross_margin",
+        "common_floor.min_cash_runway_months (< 24m, actual 11.9m)",
+        "tracks.failed_both (rev_yoy=15.6%, gm=N/A, ocf_margin=9.5%)"
+      ],
+      "price_at_rejection_usd": 13.6,
+      "market_cap_at_rejection_usd_m": 839.48,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "FWRG",
+        "as_of_date": "2026-12-14",
+        "cik": "0001789940",
+        "company_name": "First Watch Restaurant Group, Inc.",
+        "price_usd": 13.6,
+        "market_cap_usd_m": 839.48,
+        "ev_to_sales": 1.41,
+        "ttm_revenue_usd_m": 1351.84,
+        "revenue_yoy_growth": 0.156,
+        "gross_margin": null,
+        "gross_margin_yoy_change": null,
+        "ocf_usd_m": 128.91,
+        "fcf_usd_m": -21.16,
+        "cash_and_st_inv_usd_m": 21.07,
+        "cash_runway_months": 11.9,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.2261,
+        "annual_share_dilution": 0.0113,
+        "filing_accession": "0001789940-26-000100"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "KDK",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "autonomous_freight_logistics",
+      "failed_rules": [
+        "common_floor.min_ttm_revenue (< $20M, actual $9.35M)",
+        "missing_gross_margin",
+        "common_floor.min_cash_runway_months (< 24m, actual 2.5m)",
+        "common_floor.max_annual_share_dilution (> 6.0%, actual 180.2%)",
+        "tracks.failed_both (rev_yoy=-43.2%, gm=N/A, ocf_margin=-1316.3%)"
+      ],
+      "price_at_rejection_usd": 1.24,
+      "market_cap_at_rejection_usd_m": 253.06,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "KDK",
+        "as_of_date": "2026-12-14",
+        "cik": "0001853138",
+        "company_name": "Kodiak AI, Inc.",
+        "price_usd": 1.24,
+        "market_cap_usd_m": 253.06,
+        "ev_to_sales": 43.9,
+        "ttm_revenue_usd_m": 9.35,
+        "revenue_yoy_growth": -0.4316,
+        "gross_margin": null,
+        "gross_margin_yoy_change": null,
+        "ocf_usd_m": -123.07,
+        "fcf_usd_m": -145.46,
+        "cash_and_st_inv_usd_m": 30.88,
+        "cash_runway_months": 2.5,
+        "short_term_debt_to_cash": 0.4307,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 1.8025,
+        "filing_accession": "0001628280-26-071686"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "KULR",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "humanoid_industrial_robotics",
+      "failed_rules": [
+        "common_floor.min_gross_margin (< 20%, actual 1.6%)",
+        "common_floor.min_cash_runway_months (< 24m, actual 14.7m)",
+        "common_floor.max_annual_share_dilution (> 6.0%, actual 12.6%)",
+        "tracks.failed_both (rev_yoy=99.3%, gm=1.6%, ocf_margin=-194.8%)"
+      ],
+      "price_at_rejection_usd": 1.19,
+      "market_cap_at_rejection_usd_m": 55.07,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "KULR",
+        "as_of_date": "2026-12-14",
+        "cik": "0001662684",
+        "company_name": "KULR Technology Group, Inc.",
+        "price_usd": 1.19,
+        "market_cap_usd_m": 55.07,
+        "ev_to_sales": 0.16,
+        "ttm_revenue_usd_m": 21.1,
+        "revenue_yoy_growth": 0.9926,
+        "gross_margin": 0.0157,
+        "gross_margin_yoy_change": -0.3202,
+        "ocf_usd_m": -41.11,
+        "fcf_usd_m": -44.47,
+        "cash_and_st_inv_usd_m": 54.46,
+        "cash_runway_months": 14.7,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 0.1258,
+        "filing_accession": "0001104659-26-124824"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "KVHI",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "commercial_space_launch_leo",
+      "failed_rules": [
+        "missing_gross_margin",
+        "tracks.failed_both (rev_yoy=25.7%, gm=N/A, ocf_margin=1.4%)"
+      ],
+      "price_at_rejection_usd": 7.65,
+      "market_cap_at_rejection_usd_m": 139.03,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "KVHI",
+        "as_of_date": "2026-12-14",
+        "cik": "0001007587",
+        "company_name": "KVH Industries, Inc.",
+        "price_usd": 7.65,
+        "market_cap_usd_m": 139.03,
+        "ev_to_sales": 0.69,
+        "ttm_revenue_usd_m": 135.01,
+        "revenue_yoy_growth": 0.257,
+        "gross_margin": null,
+        "gross_margin_yoy_change": null,
+        "ocf_usd_m": 1.85,
+        "fcf_usd_m": -5.81,
+        "cash_and_st_inv_usd_m": 50.7,
+        "cash_runway_months": 104.8,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.0052,
+        "annual_share_dilution": -0.0573,
+        "filing_accession": "0001007587-26-000031"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "LAC",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "grid_scale_battery_storage",
+      "failed_rules": [
+        "missing_ttm_revenue",
+        "missing_gross_margin",
+        "common_floor.min_cash_runway_months (< 24m, actual 8.8m)",
+        "common_floor.max_annual_share_dilution (> 6.0%, actual 62.1%)",
+        "tracks.failed_both (rev_yoy=N/A, gm=N/A, ocf_margin=N/A)"
+      ],
+      "price_at_rejection_usd": 1.12,
+      "market_cap_at_rejection_usd_m": 422.61,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "LAC",
+        "as_of_date": "2026-12-14",
+        "cik": "0001966983",
+        "company_name": "Lithium Americas Corp.",
+        "price_usd": 1.12,
+        "market_cap_usd_m": 422.61,
+        "ev_to_sales": null,
+        "ttm_revenue_usd_m": null,
+        "revenue_yoy_growth": null,
+        "gross_margin": null,
+        "gross_margin_yoy_change": null,
+        "ocf_usd_m": -35.28,
+        "fcf_usd_m": -1313.72,
+        "cash_and_st_inv_usd_m": 961.6,
+        "cash_runway_months": 8.8,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 0.6208,
+        "filing_accession": "0001193125-26-456750"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "LASE",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "autonomous_defense_systems",
+      "failed_rules": [
+        "common_floor.min_ttm_revenue (< $20M, actual $6.4M)",
+        "common_floor.min_gross_margin (< 20%, actual -16.4%)",
+        "common_floor.min_cash_runway_months (< 24m, actual 7.3m)",
+        "common_floor.max_annual_share_dilution (> 6.0%, actual 201.2%)",
+        "tracks.failed_both (rev_yoy=-10.4%, gm=-16.4%, ocf_margin=-193.8%)"
+      ],
+      "price_at_rejection_usd": 0.462,
+      "market_cap_at_rejection_usd_m": 28.03,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "LASE",
+        "as_of_date": "2026-12-14",
+        "cik": "0001807887",
+        "company_name": "LASE Corp.",
+        "price_usd": 0.462,
+        "market_cap_usd_m": 28.03,
+        "ev_to_sales": 3.81,
+        "ttm_revenue_usd_m": 6.4,
+        "revenue_yoy_growth": -0.1036,
+        "gross_margin": -0.1644,
+        "gross_margin_yoy_change": -0.2588,
+        "ocf_usd_m": -12.4,
+        "fcf_usd_m": -12.47,
+        "cash_and_st_inv_usd_m": 7.64,
+        "cash_runway_months": 7.3,
+        "short_term_debt_to_cash": 0.0,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 2.0122,
+        "filing_accession": "0001493152-26-051194"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
+    },
+    {
+      "ticker": "LBRT",
+      "rejected_at": "2026-12-14",
+      "stage": "LAYER2_QUANT",
+      "industry_slug": "next_gen_geothermal_baseload",
+      "failed_rules": [
+        "common_floor.min_gross_margin (< 20%, actual 18.0%)",
+        "common_floor.min_cash_runway_months (< 24m, actual 2.2m)",
+        "tracks.failed_both (rev_yoy=13.7%, gm=18.0%, ocf_margin=12.6%)"
+      ],
+      "price_at_rejection_usd": 11.52,
+      "market_cap_at_rejection_usd_m": 1879.97,
+      "spy_price_at_rejection": 705.29,
+      "qqq_price_at_rejection": 640.57,
+      "metrics_snapshot": {
+        "ticker": "LBRT",
+        "as_of_date": "2026-12-14",
+        "cik": "0001694028",
+        "company_name": "Liberty Energy Inc.",
+        "price_usd": 11.52,
+        "market_cap_usd_m": 1879.97,
+        "ev_to_sales": 0.76,
+        "ttm_revenue_usd_m": 4444.67,
+        "revenue_yoy_growth": 0.1365,
+        "gross_margin": 0.1802,
+        "gross_margin_yoy_change": -0.0309,
+        "ocf_usd_m": 559.74,
+        "fcf_usd_m": -652.46,
+        "cash_and_st_inv_usd_m": 118.97,
+        "cash_runway_months": 2.2,
+        "short_term_debt_to_cash": 0.1001,
+        "goodwill_to_total_assets": 0.0,
+        "annual_share_dilution": 0.0076,
+        "filing_accession": "0001694028-26-000062"
+      },
+      "notes": "Failed fundamental or financial floor hard filters."
     }
   ],
   "post_mortem": {
@@ -6141,6 +6947,10 @@
     ]
   },
   "reports": [
+    {
+      "filename": "20261214_044931_topic_radar.md",
+      "content": "# [TRIGGER] Layer 1 Radar: 3 Industry Awakening(s)\n\n- **sic_7372** (自动建档为 DORMANT 休眠跟踪): Unique S-1 filers=11 (>=5), tickers=9\n- **autonomous_freight_logistics** (自动发现并激活): AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($3,576M >= $1,000M); sector_yoy (36.1% >= 25%); sec_cluster_180d (17 >= 3)\n- **specialty_fast_casual_consumer** (自动发现并激活): AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($17,850M >= $1,000M); sec_cluster_180d (18 >= 3)\n"
+    },
     {
       "filename": "20261206_213757_topic_radar.md",
       "content": "# [TRIGGER] Layer 1 Radar: 3 Industry Awakening(s)\n\n- **humanoid_industrial_robotics** (自动发现并激活): AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($1,782M >= $1,000M); sector_yoy (166.7% >= 25%); sec_cluster_180d (39 >= 3)\n- **grid_scale_battery_storage** (自动发现并激活): AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($5,565M >= $1,000M); sec_cluster_180d (18 >= 3)\n- **next_gen_geothermal_baseload** (自动发现并激活): AWAKENED DORMANT -> ACTIVE via: leaders_agg_rev ($35,007M >= $1,000M); sec_cluster_180d (19 >= 3)\n"
