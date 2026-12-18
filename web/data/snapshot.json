@@ -1,6 +1,6 @@
 {
   "env": "prod",
-  "generated_at": "2026-12-17T02:07:43.493426+00:00",
+  "generated_at": "2026-12-18T01:18:22.462806+00:00",
   "rules_version": "0.3.0",
   "rules": {
     "version": "0.3.0",
@@ -3644,9 +3644,9 @@
       "monitor_state": {
         "status": "WATCHING",
         "consecutive_days_below_target": 0,
-        "last_checked_at": "2026-12-17",
-        "last_market_cap_usd_m": 31862.99,
-        "last_price_usd": 391.28,
+        "last_checked_at": "2026-12-18",
+        "last_market_cap_usd_m": 33762.82,
+        "last_price_usd": 414.61,
         "last_alert_at": null,
         "last_alert_market_cap_usd_m": null
       },
@@ -3678,9 +3678,9 @@
       "monitor_state": {
         "status": "WATCHING",
         "consecutive_days_below_target": 0,
-        "last_checked_at": "2026-12-17",
-        "last_market_cap_usd_m": 18260.83,
-        "last_price_usd": 31.43,
+        "last_checked_at": "2026-12-18",
+        "last_market_cap_usd_m": 18772.11,
+        "last_price_usd": 32.31,
         "last_alert_at": null,
         "last_alert_market_cap_usd_m": null
       },
