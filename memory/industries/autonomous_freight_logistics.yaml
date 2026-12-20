@@ -2,7 +2,7 @@ slug: autonomous_freight_logistics
 name: 无人货运与自动驾驶物流
 status: ACTIVE
 created_at: '2026-12-14'
-last_scanned_at: '2026-12-14'
+last_scanned_at: '2026-12-20'
 last_state_change_at: '2026-12-14'
 thesis_snapshot:
   profit_pool_description: 北美干线卡车运输与矿区港口封闭场景的高人力成本池
@@ -51,19 +51,19 @@ history:
     sector_yoy (36.1% >= 25%); sec_cluster_180d (17 >= 3)'
 latest_radar_snapshot:
   slug: autonomous_freight_logistics
-  as_of_date: '2026-12-14'
+  as_of_date: '2026-12-20'
   leaders_aggregate_revenue_usd_m: 3576.17
   leaders_median_yoy_growth: 0.3613
   leaders_sampled: 4
   usaspending_12m_award_usd_m: 0.01
   usaspending_yoy_growth: -0.9981
-  sec_cluster_filings_180d: 17
+  sec_cluster_filings_180d: 18
   sec_discovered_tickers:
   - TVA
   - AUR
+  - OSS
   - SAIA
   - AEVA
   - KDK
-  - OSS
   - TFIN
   transcript_mentions: 0

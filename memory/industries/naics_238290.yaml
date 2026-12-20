@@ -1,0 +1,43 @@
+slug: naics_238290
+name: Other Building Equipment Contractors (NAICS 238290)
+status: DORMANT
+created_at: '2026-12-20'
+last_scanned_at: '2026-12-20'
+last_state_change_at: '2026-12-20'
+thesis_snapshot:
+  profit_pool_description: 美国联邦采购门类 NAICS 238290（Other Building Equipment Contractors）的存量财政与基础设施预算池
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +123.7%，需核查是否源于技术代际切换或政策刚需
+  winner_take_all_dynamics: Pending Layer 1/3 human thesis refinement.
+signals:
+  sec_keywords: []
+  sic_codes: []
+  naics_codes:
+  - '238290'
+  usaspending_keywords: []
+  bellwether_mentions: []
+awaken_conditions:
+  min_leaders_aggregate_revenue_usd_m: 1000
+  consecutive_high_growth_quarters: 2
+  min_sector_yoy_revenue_growth: 0.25
+  usaspending_12m_award_usd_m: 250
+  min_sec_cluster_filings_180d: 3
+leader_tickers: []
+candidate_tickers: []
+history:
+- date: '2026-12-20'
+  event: AUTO_ENROLLED_DORMANT
+  from_status: null
+  to_status: DORMANT
+  evidence: 'Enrolled blind-discovery signal (USASPENDING_NAICS: +123.7% YoY ($799M
+    TTM))'
+latest_radar_snapshot:
+  slug: naics_238290
+  as_of_date: '2026-12-20'
+  leaders_aggregate_revenue_usd_m: null
+  leaders_median_yoy_growth: null
+  leaders_sampled: 0
+  usaspending_12m_award_usd_m: 799.19
+  usaspending_yoy_growth: 1.2368
+  sec_cluster_filings_180d: 0
+  sec_discovered_tickers: []
+  transcript_mentions: 0
