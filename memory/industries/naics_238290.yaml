@@ -2,7 +2,7 @@ slug: naics_238290
 name: Other Building Equipment Contractors (NAICS 238290)
 status: DORMANT
 created_at: '2026-12-20'
-last_scanned_at: '2026-12-20'
+last_scanned_at: '2026-12-27'
 last_state_change_at: '2026-12-20'
 thesis_snapshot:
   profit_pool_description: 美国联邦采购门类 NAICS 238290（Other Building Equipment Contractors）的存量财政与基础设施预算池
@@ -32,12 +32,12 @@ history:
     TTM))'
 latest_radar_snapshot:
   slug: naics_238290
-  as_of_date: '2026-12-20'
+  as_of_date: '2026-12-27'
   leaders_aggregate_revenue_usd_m: null
   leaders_median_yoy_growth: null
   leaders_sampled: 0
-  usaspending_12m_award_usd_m: 799.19
-  usaspending_yoy_growth: 1.2368
+  usaspending_12m_award_usd_m: 809.35
+  usaspending_yoy_growth: 1.2728
   sec_cluster_filings_180d: 0
   sec_discovered_tickers: []
   transcript_mentions: 0

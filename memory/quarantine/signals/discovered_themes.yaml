@@ -1,41 +1,19 @@
-last_scanned_at: '2026-12-20'
+last_scanned_at: '2026-12-27'
 total_signals: 23
-new_signals_count: 7
+new_signals_count: 6
 signals:
-- slug: naics_238290
-  name: Other Building Equipment Contractors (NAICS 238290)
-  source: USASPENDING_NAICS
-  headline_metric: +123.7% YoY ($799M TTM)
-  rationale: 联邦政府采购门类 NAICS 238290 近 12 个月合同额由 $357M 跃升至 $799M（同比 +123.7%）。
-  discovered_at: '2026-12-14'
-  last_seen_at: '2026-12-20'
-  status: PROMOTED
-  metrics:
-    ttm_award_usd_m: 799.19
-    prior_ttm_award_usd_m: 357.29
-    yoy_growth: 1.2368
-  sec_keywords: []
-  usaspending_keywords: []
-  naics_codes:
-  - '238290'
-  sic_codes: []
-  discovered_tickers: []
-  profit_pool_description: 美国联邦采购门类 NAICS 238290（Other Building Equipment Contractors）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +123.7%，需核查是否源于技术代际切换或政策刚需
-  auto_enrolled: true
-  promoted_at: '2026-12-20'
 - slug: naics_325180
   name: Other Basic Inorganic Chemical Manufacturing (NAICS 325180)
   source: USASPENDING_NAICS
-  headline_metric: +818.2% YoY ($3,114M TTM)
-  rationale: 联邦政府采购门类 NAICS 325180 近 12 个月合同额由 $339M 跃升至 $3,114M（同比 +818.2%）。
+  headline_metric: +841.5% YoY ($3,114M TTM)
+  rationale: 联邦政府采购门类 NAICS 325180 近 12 个月合同额由 $331M 跃升至 $3,114M（同比 +841.5%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-12-20'
-  status: NEW
+  last_seen_at: '2026-12-27'
+  status: PROMOTED
   metrics:
-    ttm_award_usd_m: 3113.61
-    prior_ttm_award_usd_m: 339.11
-    yoy_growth: 8.1816
+    ttm_award_usd_m: 3113.72
+    prior_ttm_award_usd_m: 330.71
+    yoy_growth: 8.4152
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -43,20 +21,22 @@ signals:
   sic_codes: []
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 325180（Other Basic Inorganic Chemical Manufacturing）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +818.2%，需核查是否源于技术代际切换或政策刚需
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +841.5%，需核查是否源于技术代际切换或政策刚需
+  auto_enrolled: true
+  promoted_at: '2026-12-27'
 - slug: naics_331491
   name: Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding
     (NAICS 331491)
   source: USASPENDING_NAICS
-  headline_metric: +131.3% YoY ($1,096M TTM)
-  rationale: 联邦政府采购门类 NAICS 331491 近 12 个月合同额由 $474M 跃升至 $1,096M（同比 +131.3%）。
+  headline_metric: +127.7% YoY ($1,088M TTM)
+  rationale: 联邦政府采购门类 NAICS 331491 近 12 个月合同额由 $478M 跃升至 $1,088M（同比 +127.7%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-12-20'
+  last_seen_at: '2026-12-27'
   status: NEW
   metrics:
-    ttm_award_usd_m: 1095.72
-    prior_ttm_award_usd_m: 473.67
-    yoy_growth: 1.3133
+    ttm_award_usd_m: 1087.76
+    prior_ttm_award_usd_m: 477.79
+    yoy_growth: 1.2767
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -65,19 +45,19 @@ signals:
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 331491（Nonferrous Metal (except Copper and
     Aluminum) Rolling, Drawing, and Extruding）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +131.3%，需核查是否源于技术代际切换或政策刚需
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +127.7%，需核查是否源于技术代际切换或政策刚需
 - slug: naics_334210
   name: Telephone Apparatus Manufacturing (NAICS 334210)
   source: USASPENDING_NAICS
-  headline_metric: +143.2% YoY ($1,460M TTM)
-  rationale: 联邦政府采购门类 NAICS 334210 近 12 个月合同额由 $601M 跃升至 $1,460M（同比 +143.2%）。
+  headline_metric: +211.0% YoY ($1,841M TTM)
+  rationale: 联邦政府采购门类 NAICS 334210 近 12 个月合同额由 $592M 跃升至 $1,841M（同比 +211.0%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-12-20'
+  last_seen_at: '2026-12-27'
   status: NEW
   metrics:
-    ttm_award_usd_m: 1460.34
-    prior_ttm_award_usd_m: 600.55
-    yoy_growth: 1.4317
+    ttm_award_usd_m: 1840.59
+    prior_ttm_award_usd_m: 591.83
+    yoy_growth: 2.11
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -85,39 +65,40 @@ signals:
   sic_codes: []
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 334210（Telephone Apparatus Manufacturing）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +143.2%，需核查是否源于技术代际切换或政策刚需
-- slug: naics_541199
-  name: All Other Legal Services (NAICS 541199)
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +211.0%，需核查是否源于技术代际切换或政策刚需
+- slug: naics_336110
+  name: Automobile and Light Duty Motor Vehicle Manufacturing (NAICS 336110)
   source: USASPENDING_NAICS
-  headline_metric: +107.9% YoY ($880M TTM)
-  rationale: 联邦政府采购门类 NAICS 541199 近 12 个月合同额由 $423M 跃升至 $880M（同比 +107.9%）。
-  discovered_at: '2026-12-20'
-  last_seen_at: '2026-12-20'
+  headline_metric: +123.2% YoY ($819M TTM)
+  rationale: 联邦政府采购门类 NAICS 336110 近 12 个月合同额由 $367M 跃升至 $819M（同比 +123.2%）。
+  discovered_at: '2026-12-27'
+  last_seen_at: '2026-12-27'
   status: NEW
   metrics:
-    ttm_award_usd_m: 879.74
-    prior_ttm_award_usd_m: 423.12
-    yoy_growth: 1.0792
+    ttm_award_usd_m: 819.35
+    prior_ttm_award_usd_m: 367.04
+    yoy_growth: 1.2323
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
-  - '541199'
+  - '336110'
   sic_codes: []
   discovered_tickers: []
-  profit_pool_description: 美国联邦采购门类 NAICS 541199（All Other Legal Services）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +107.9%，需核查是否源于技术代际切换或政策刚需
+  profit_pool_description: 美国联邦采购门类 NAICS 336110（Automobile and Light Duty Motor Vehicle
+    Manufacturing）的存量财政与基础设施预算池
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +123.2%，需核查是否源于技术代际切换或政策刚需
 - slug: naics_541711
   name: Research and Development in Biotechnology (NAICS 541711)
   source: USASPENDING_NAICS
-  headline_metric: +242.6% YoY ($1,408M TTM)
-  rationale: 联邦政府采购门类 NAICS 541711 近 12 个月合同额由 $411M 跃升至 $1,408M（同比 +242.6%）。
+  headline_metric: +266.0% YoY ($1,405M TTM)
+  rationale: 联邦政府采购门类 NAICS 541711 近 12 个月合同额由 $384M 跃升至 $1,405M（同比 +266.0%）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-12-20'
+  last_seen_at: '2026-12-27'
   status: NEW
   metrics:
-    ttm_award_usd_m: 1408.35
-    prior_ttm_award_usd_m: 411.14
-    yoy_growth: 2.4255
+    ttm_award_usd_m: 1405.15
+    prior_ttm_award_usd_m: 383.94
+    yoy_growth: 2.6599
   sec_keywords: []
   usaspending_keywords: []
   naics_codes:
@@ -125,96 +106,34 @@ signals:
   sic_codes: []
   discovered_tickers: []
   profit_pool_description: 美国联邦采购门类 NAICS 541711（Research and Development in Biotechnology）的存量财政与基础设施预算池
-  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +242.6%，需核查是否源于技术代际切换或政策刚需
-- slug: sic_2836
-  name: Biological Products (Biotech) (SIC 2836)
-  source: SEC_S1_CLUSTER
-  headline_metric: 5 家公司 180天递交 S-1
-  rationale: 近 180 天共有 5 家独立企业在 SIC 2836 下密集递交 S-1 IPO 招股书（含 Diagonal Therapeutics,
-    Inc.  (CIK 0002153984)、Remix Therapeutics, Inc.  (RMTX)  (CIK 0001787297)、Alopexx,
-    Inc.  (CIK 0001880995)）。
-  discovered_at: '2026-11-25'
-  last_seen_at: '2026-12-20'
-  status: PROMOTED
-  metrics:
-    unique_s1_filers_180d: 5
-    sample_filers:
-    - Diagonal Therapeutics, Inc.  (CIK 0002153984)
-    - Remix Therapeutics, Inc.  (RMTX)  (CIK 0001787297)
-    - Alopexx, Inc.  (CIK 0001880995)
-    - Inmune Bio Inc.  (INMB)  (CIK 0001711754)
-    - EXOZYMES INC.  (EXOZ)  (CIK 0002010788)
-  sec_keywords: []
-  usaspending_keywords: []
-  naics_codes: []
-  sic_codes:
-  - '2836'
-  discovered_tickers:
-  - RMTX
-  - ALIM
-  - INMB
-  - EXOZ
-  profit_pool_description: 一级市场资本密集涌入的 SIC 2836（Biological Products (Biotech)）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 5 家独立公司集中 IPO，往往映射细分赛道商业化拐点
-  auto_enrolled: true
-  promoted_at: '2026-12-20'
-- slug: sic_7371
-  name: Custom Computer Programming Services (SIC 7371)
-  source: SEC_S1_CLUSTER
-  headline_metric: 5 家公司 180天递交 S-1
-  rationale: 近 180 天共有 5 家独立企业在 SIC 7371 下密集递交 S-1 IPO 招股书（含 Ja-Lika Corp  (CIK 0002158764)、Change
-    Agents Corporation.  (CHGA)  (CIK 0001630212)、ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK
-    0001985554)）。
-  discovered_at: '2026-12-06'
-  last_seen_at: '2026-12-20'
-  status: PROMOTED
-  metrics:
-    unique_s1_filers_180d: 5
-    sample_filers:
-    - Ja-Lika Corp  (CIK 0002158764)
-    - Change Agents Corporation.  (CHGA)  (CIK 0001630212)
-    - ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK 0001985554)
-    - Tattvance Corp  (CIK 0002153476)
-    - Cycurion, Inc.  (CYCU, CYCUW)  (CIK 0001868419)
-  sec_keywords: []
-  usaspending_keywords: []
-  naics_codes: []
-  sic_codes:
-  - '7371'
-  discovered_tickers:
-  - CHGA
-  - ADVI
-  - CYCU
-  profit_pool_description: 一级市场资本密集涌入的 SIC 7371（Custom Computer Programming Services）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 5 家独立公司集中 IPO，往往映射细分赛道商业化拐点
-  auto_enrolled: true
-  promoted_at: '2026-12-20'
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +266.0%，需核查是否源于技术代际切换或政策刚需
 - slug: sic_7374
   name: Computer Processing & Cloud Infrastructure (SIC 7374)
   source: SEC_S1_CLUSTER
   headline_metric: 4 家公司 180天递交 S-1
-  rationale: 近 180 天共有 4 家独立企业在 SIC 7374 下密集递交 S-1 IPO 招股书（含 ConsumerDirect, Inc  (CIK
-    0001569744)、AUDDIA INC.  (AUUD)  (CIK 0001554818)、Liftoff Mobile, Inc.  (LFTO)  (CIK
-    0001850351)）。
+  rationale: 近 180 天共有 4 家独立企业在 SIC 7374 下密集递交 S-1 IPO 招股书（含 Onfolio Holdings, Inc  (ONFO,
+    ONFOP, ONFOW)  (CIK 0001825452)、ConsumerDirect, Inc  (CIK 0001569744)、AUDDIA INC.  (AUUD)  (CIK
+    0001554818)）。
   discovered_at: '2026-12-20'
-  last_seen_at: '2026-12-20'
+  last_seen_at: '2026-12-27'
   status: NEW
   metrics:
     unique_s1_filers_180d: 4
     sample_filers:
+    - Onfolio Holdings, Inc  (ONFO, ONFOP, ONFOW)  (CIK 0001825452)
     - ConsumerDirect, Inc  (CIK 0001569744)
     - AUDDIA INC.  (AUUD)  (CIK 0001554818)
     - Liftoff Mobile, Inc.  (LFTO)  (CIK 0001850351)
-    - SeeQC, Inc.  (SEQC)  (CIK 0001779977)
   sec_keywords: []
   usaspending_keywords: []
   naics_codes: []
   sic_codes:
   - '7374'
   discovered_tickers:
+  - ONFO
+  - CNDR
   - AUUD
   - LFTO
-  - SEQC
   profit_pool_description: 一级市场资本密集涌入的 SIC 7374（Computer Processing & Cloud Infrastructure）细分行业集群
   demand_innovation_hypothesis: 180 天内出现 4 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: sic_8731
@@ -225,7 +144,7 @@ signals:
     0001938570)、iSpecimen Inc.  (ISPC)  (CIK 0001558569)、bioAffinity Technologies,
     Inc.  (BIAF, BIAFW)  (CIK 0001712762)）。
   discovered_at: '2026-12-20'
-  last_seen_at: '2026-12-20'
+  last_seen_at: '2026-12-27'
   status: NEW
   metrics:
     unique_s1_filers_180d: 4
@@ -245,30 +164,53 @@ signals:
   - BCRP
   profit_pool_description: 一级市场资本密集涌入的 SIC 8731（Commercial Physical & Biological Research）细分行业集群
   demand_innovation_hypothesis: 180 天内出现 4 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+- slug: naics_238290
+  name: Other Building Equipment Contractors (NAICS 238290)
+  source: USASPENDING_NAICS
+  headline_metric: +127.3% YoY ($809M TTM)
+  rationale: 联邦政府采购门类 NAICS 238290 近 12 个月合同额由 $356M 跃升至 $809M（同比 +127.3%）。
+  discovered_at: '2026-12-14'
+  last_seen_at: '2026-12-27'
+  status: PROMOTED
+  metrics:
+    ttm_award_usd_m: 809.35
+    prior_ttm_award_usd_m: 356.1
+    yoy_growth: 1.2728
+  sec_keywords: []
+  usaspending_keywords: []
+  naics_codes:
+  - '238290'
+  sic_codes: []
+  discovered_tickers: []
+  profit_pool_description: 美国联邦采购门类 NAICS 238290（Other Building Equipment Contractors）的存量财政与基础设施预算池
+  demand_innovation_hypothesis: 近 12 个月联邦订单同比放量 +127.3%，需核查是否源于技术代际切换或政策刚需
 - slug: sic_2834
   name: Pharmaceutical Preparations (SIC 2834)
   source: SEC_S1_CLUSTER
-  headline_metric: 13 家公司 180天递交 S-1
-  rationale: 近 180 天共有 13 家独立企业在 SIC 2834 下密集递交 S-1 IPO 招股书（含 60 DEGREES PHARMACEUTICALS,
-    INC.  (SXTP, SXTPW)  (CIK 0001946563)、BirchBioMed Inc.  (BRBM)  (CIK 0001670747)、Starton
-    Holdings, Inc.  (CIK 0002049977)）。
+  headline_metric: 15 家公司 180天递交 S-1
+  rationale: 近 180 天共有 15 家独立企业在 SIC 2834 下密集递交 S-1 IPO 招股书（含 Lantern Pharma Inc.  (LTRN)  (CIK
+    0001763950)、Oak Hill Bio Inc.  (RACC)  (CIK 0002118032)、Rezera Inc.  (RZRA)  (CIK
+    0002141583)）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-12-20'
+  last_seen_at: '2026-12-27'
   status: PROMOTED
   metrics:
-    unique_s1_filers_180d: 13
+    unique_s1_filers_180d: 15
     sample_filers:
+    - Lantern Pharma Inc.  (LTRN)  (CIK 0001763950)
+    - Oak Hill Bio Inc.  (RACC)  (CIK 0002118032)
+    - Rezera Inc.  (RZRA)  (CIK 0002141583)
     - 60 DEGREES PHARMACEUTICALS, INC.  (SXTP, SXTPW)  (CIK 0001946563)
     - BirchBioMed Inc.  (BRBM)  (CIK 0001670747)
-    - Starton Holdings, Inc.  (CIK 0002049977)
-    - ABVC BIOPHARMA, INC.  (ABVC, ECOC)  (CIK 0001173313)
-    - Tempest Therapeutics, Inc.  (TPST)  (CIK 0001544227)
   sec_keywords: []
   usaspending_keywords: []
   naics_codes: []
   sic_codes:
   - '2834'
   discovered_tickers:
+  - LTRN
+  - RACC
+  - RZRA
   - SXTP
   - BRBM
   - STA
@@ -276,11 +218,38 @@ signals:
   - TPST
   - KHXS
   - GOVX
-  - RNA
-  - BIVI
-  - RGBP
   profit_pool_description: 一级市场资本密集涌入的 SIC 2834（Pharmaceutical Preparations）细分行业集群
-  demand_innovation_hypothesis: 180 天内出现 13 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+  demand_innovation_hypothesis: 180 天内出现 15 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+- slug: sic_2836
+  name: Biological Products (Biotech) (SIC 2836)
+  source: SEC_S1_CLUSTER
+  headline_metric: 5 家公司 180天递交 S-1
+  rationale: 近 180 天共有 5 家独立企业在 SIC 2836 下密集递交 S-1 IPO 招股书（含 Talawar Tx Inc.  (TLWR)  (CIK
+    0002140859)、Diagonal Therapeutics, Inc.  (CIK 0002153984)、Remix Therapeutics,
+    Inc.  (RMTX)  (CIK 0001787297)）。
+  discovered_at: '2026-11-25'
+  last_seen_at: '2026-12-27'
+  status: PROMOTED
+  metrics:
+    unique_s1_filers_180d: 5
+    sample_filers:
+    - Talawar Tx Inc.  (TLWR)  (CIK 0002140859)
+    - Diagonal Therapeutics, Inc.  (CIK 0002153984)
+    - Remix Therapeutics, Inc.  (RMTX)  (CIK 0001787297)
+    - Alopexx, Inc.  (CIK 0001880995)
+    - Inmune Bio Inc.  (INMB)  (CIK 0001711754)
+  sec_keywords: []
+  usaspending_keywords: []
+  naics_codes: []
+  sic_codes:
+  - '2836'
+  discovered_tickers:
+  - TLWR
+  - RMTX
+  - ALIM
+  - INMB
+  profit_pool_description: 一级市场资本密集涌入的 SIC 2836（Biological Products (Biotech)）细分行业集群
+  demand_innovation_hypothesis: 180 天内出现 5 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: sic_3841
   name: Surgical & Medical Instruments (SIC 3841)
   source: SEC_S1_CLUSTER
@@ -309,23 +278,51 @@ signals:
   - IDXG
   profit_pool_description: 一级市场资本密集涌入的 SIC 3841（Surgical & Medical Instruments）细分行业集群
   demand_innovation_hypothesis: 180 天内出现 4 家独立公司集中 IPO，往往映射细分赛道商业化拐点
+- slug: sic_7371
+  name: Custom Computer Programming Services (SIC 7371)
+  source: SEC_S1_CLUSTER
+  headline_metric: 6 家公司 180天递交 S-1
+  rationale: 近 180 天共有 6 家独立企业在 SIC 7371 下密集递交 S-1 IPO 招股书（含 Talyxor Corp  (CIK 0002150122)、YOUNEEQAI
+    TECHNICAL SERVICES, INC.  (YQAI)  (CIK 0001976923)、Ja-Lika Corp  (CIK 0002158764)）。
+  discovered_at: '2026-12-06'
+  last_seen_at: '2026-12-27'
+  status: PROMOTED
+  metrics:
+    unique_s1_filers_180d: 6
+    sample_filers:
+    - Talyxor Corp  (CIK 0002150122)
+    - YOUNEEQAI TECHNICAL SERVICES, INC.  (YQAI)  (CIK 0001976923)
+    - Ja-Lika Corp  (CIK 0002158764)
+    - Change Agents Corporation.  (CHGA)  (CIK 0001630212)
+    - ALPHA DIGITAL VOLTZ INC.  (ADVI)  (CIK 0001985554)
+  sec_keywords: []
+  usaspending_keywords: []
+  naics_codes: []
+  sic_codes:
+  - '7371'
+  discovered_tickers:
+  - YQAI
+  - CHGA
+  - ADVI
+  profit_pool_description: 一级市场资本密集涌入的 SIC 7371（Custom Computer Programming Services）细分行业集群
+  demand_innovation_hypothesis: 180 天内出现 6 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: sic_7372
   name: Prepackaged Software (Enterprise SaaS) (SIC 7372)
   source: SEC_S1_CLUSTER
   headline_metric: 10 家公司 180天递交 S-1
-  rationale: 近 180 天共有 10 家独立企业在 SIC 7372 下密集递交 S-1 IPO 招股书（含 Neksai Inc.  (CIK 0002116411)、Holvek
-    Technologies Corp  (CIK 0002161470)、CYABRA, INC.  (CYAB)  (CIK 0002032341)）。
+  rationale: 近 180 天共有 10 家独立企业在 SIC 7372 下密集递交 S-1 IPO 招股书（含 Cashlin  (CIK 0002155673)、Aura
+    Consolidated Group, Inc.  (CIK 0002055301)、Neksai Inc.  (CIK 0002116411)）。
   discovered_at: '2026-11-25'
-  last_seen_at: '2026-12-20'
+  last_seen_at: '2026-12-27'
   status: PROMOTED
   metrics:
     unique_s1_filers_180d: 10
     sample_filers:
+    - Cashlin  (CIK 0002155673)
+    - Aura Consolidated Group, Inc.  (CIK 0002055301)
     - Neksai Inc.  (CIK 0002116411)
     - Holvek Technologies Corp  (CIK 0002161470)
     - CYABRA, INC.  (CYAB)  (CIK 0002032341)
-    - Cashlin  (CIK 0002155673)
-    - BIO KEY INTERNATIONAL INC  (BKYI)  (CIK 0001019034)
   sec_keywords: []
   usaspending_keywords: []
   naics_codes: []
@@ -338,7 +335,6 @@ signals:
   - ZENO
   - GLOH
   - ANT
-  - NSCL
   profit_pool_description: 一级市场资本密集涌入的 SIC 7372（Prepackaged Software (Enterprise SaaS)）细分行业集群
   demand_innovation_hypothesis: 180 天内出现 10 家独立公司集中 IPO，往往映射细分赛道商业化拐点
 - slug: autonomous_freight_logistics
