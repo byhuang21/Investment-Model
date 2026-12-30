@@ -14,9 +14,9 @@ targets:
 monitor_state:
   status: WATCHING
   consecutive_days_below_target: 0
-  last_checked_at: '2026-12-29'
-  last_market_cap_usd_m: 35178.93
-  last_price_usd: 432.0
+  last_checked_at: '2026-12-30'
+  last_market_cap_usd_m: 34985.94
+  last_price_usd: 429.63
   last_alert_at: null
   last_alert_market_cap_usd_m: null
 fundamentals_snapshot:
