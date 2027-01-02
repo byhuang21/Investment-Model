@@ -14,7 +14,7 @@ targets:
 monitor_state:
   status: WATCHING
   consecutive_days_below_target: 0
-  last_checked_at: '2027-01-01'
+  last_checked_at: '2027-01-02'
   last_market_cap_usd_m: 19422.83
   last_price_usd: 33.43
   last_alert_at: null
